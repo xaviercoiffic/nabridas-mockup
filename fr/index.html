@@ -12,7 +12,9 @@
 <link rel="alternate" hreflang="fr" href="https://nabridas.mu/fr/">
 <meta property="og:title" content="Piscines, équipements et réservoirs à Maurice | Nabridas">
 <meta property="og:description" content="Robots, pompes et filtres en ligne, ou devis pour une piscine en fibre de verre fabriquée à Maurice. Cinq Pool Shops dans l’île.">
-<meta property="og:image" content="https://nabridas.mu/wp-content/uploads/2026/09/nabridas-og-default-1200x630.jpg">
+<meta property="og:image" content="https://xaviercoiffic.github.io/nabridas-mockup/assets/img/nabridas-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/art/ring.svg" type="image/svg+xml">
@@ -241,7 +243,7 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 .foot{display:flex;gap:2.5rem;padding-bottom:3rem}
 .foot>div{flex:1 1 0}.foot>div:first-child{flex:2 1 0}.foot>div:first-child p{max-width:36ch}
 .foot ul{list-style:none}.foot li{padding:.32rem 0}.foot li a{text-decoration:none}.foot li a:hover{text-decoration:underline;text-underline-offset:.3em}
-.foot h3{font-size:1.1rem;letter-spacing:-.01em;margin-bottom:.5rem}
+.foot h2{font-size:1.1rem;letter-spacing:-.01em;margin-bottom:.5rem}
 .legal{border-top:1px solid rgba(255,255,255,.25);padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.9375rem}
 
 /* Shop page */
@@ -612,6 +614,25 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
 @media(max-width:1240px){.thumbs li{flex-basis:calc((100% - 3*var(--gap))/4)}}
 @media(max-width:1024px){.story-cols{flex-direction:column}.toc{position:static;flex:none;width:100%;padding:1.4rem;border-radius:var(--radius);background:var(--colour-tint)}.leaf.l{display:none}.leaf.r{flex-basis:100%}.leaf-turn.one{left:0;width:100%;transform-origin:0 50%}}
 @media(max-width:767px){html[lang=fr] .page-hero:has(.float.dodo) .lead{padding-bottom:3.4rem}.story-body blockquote{font-size:1.6rem}.byl:last-child{display:none}.book-bar{flex-wrap:wrap}.book-bar .btn{width:100%;margin:.3rem 0 0}.thumbs li{flex-basis:calc((100% - var(--gap))/2)}.cat-head .btn{margin-bottom:.4rem}.cat-band>img{width:66%;top:auto;margin:0;bottom:2rem;right:8%}}
+/* Iteration 1: close the gaps */
+.promo.last{flex:1 1 0!important;min-width:min(100%,14rem);min-height:20rem}.promo.last h2{max-width:none}.promo.last img{position:static;width:min(78%,17rem);height:auto;margin:auto;rotate:-4deg;border-radius:.5rem;box-shadow:0 1.2rem 2rem -1rem rgba(14,47,86,.5)}
+.then{margin-top:clamp(1.6rem,2.6vw,3.4rem);max-width:36rem}.then img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--radius-lg)}.then figcaption{margin-top:.7rem;font-size:.95rem}
+.with-art img{width:min(24rem,80%);margin-top:1.4rem}
+.foot h2{letter-spacing:-.02em}
+@media(min-width:1900px){.promo.last img{position:absolute;margin:0;width:19rem;right:6%;bottom:auto;top:1.6rem}.promo.last{min-height:18rem}}
+@media(min-width:768px) and (max-width:1024px){
+  .posts:not(:has(>:nth-child(4))) .post{flex-basis:calc((100% - 2*var(--gap))/3)}.posts:not(:has(>:nth-child(4))) h3{font-size:1.25rem}
+  .crew{max-width:none}.crew>img:first-child{aspect-ratio:16/10;object-position:50% 25%}
+  .hero .scene{margin-top:-10vw}.promo.last{flex-basis:100%!important;min-height:16rem}.promo.last img{position:absolute;margin:0;width:19rem;right:7%;bottom:auto;top:1.6rem}
+}
+@media(max-width:1024px){.then{display:none}.with-art img{display:none}}
+@media(max-width:767px){
+  .posts{gap:1.1rem}.post{display:flex;gap:1.1rem;align-items:center}.post .shot{flex:0 0 36%;aspect-ratio:1;margin:0;border-radius:1.2rem}.post>:not(.shot){min-width:0}.post h3{font-size:1.2rem}.post .when{flex-wrap:wrap;gap:0 .7rem;font-size:.875rem}
+  .promo.last{flex-basis:100%!important;min-height:0}.promo.last img{width:72%;margin:.4rem auto}
+  .story>img{aspect-ratio:1;scale:1.45;transform-origin:8% 88%}
+  .line{position:relative}.line .amt{position:absolute;right:0;top:1.2rem}.line:has(.amt) h3{padding-right:6.2rem}.line:has(.amt) .t{padding-right:0}
+  .post p{text-wrap:pretty}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -724,7 +745,7 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
 <!-- Section: Catalogue -->
 <section class="section tight"><div class="container"><div class="band cat-band" style="background:#A9E4EC"><h2>Envie de feuilleter ?</h2><p class="lead">Le nouveau catalogue : 16 pages de piscines, pompes et réservoirs.</p><a class="btn" href="catalogue.html">Lire le catalogue</a><img src="../assets/catalogue/p01.webp" alt="" width="1100" height="778" loading="lazy"></div></div></section>
 <!-- Section: News -->
-<section class="section tight"><div class="container"><div class="head-row"><h2>Ça fait des vagues</h2><a class="btn" href="newsfeed.html">Tous les articles</a></div><div class="posts"><article class="post"><a class="shot cut" href="tank-size.html" data-soon="Cet article aura la même mise en page que le guide des réservoirs" data-href="tank-size.html" data-label="Voir l’exemple" tabindex="-1" aria-hidden="true" style="background:#EAF6FA"><img src="../assets/img/akeron-magnesium-chlorinator.webp" alt="Électrolyseur au magnésium Akeron et sa cellule" width="800" height="600" loading="lazy"></a><p class="when"><b>Conseils</b><time datetime="2026-09-15">15 septembre 2026</time></p><h3><a href="tank-size.html" data-soon="Cet article aura la même mise en page que le guide des réservoirs" data-href="tank-size.html" data-label="Voir l’exemple">Et si votre piscine passait au magnésium ?</a></h3><p>Une eau plus douce, proche de l’eau de source.</p></article><article class="post"><a class="shot art" href="tank-size.html" data-soon="Cet article aura la même mise en page que le guide des réservoirs" data-href="tank-size.html" data-label="Voir l’exemple" tabindex="-1" aria-hidden="true" style="background:#A9E4EC"><img src="../assets/art/cat-water.svg" alt="" width="800" height="600" loading="lazy"></a><p class="when"><b>Idées</b><time datetime="2026-09-08">8 septembre 2026</time></p><h3><a href="tank-size.html" data-soon="Cet article aura la même mise en page que le guide des réservoirs" data-href="tank-size.html" data-label="Voir l’exemple">Une maison qui prend soin de son eau</a></h3><p>Soleil, eau de pluie et pompes qui travaillent ensemble.</p></article><article class="post"><a class="shot art" href="tank-size.html" tabindex="-1" aria-hidden="true" style="background:#8FCBEA"><img src="../assets/art/tanks.svg" alt="" width="800" height="600" loading="lazy"></a><p class="when"><b>Conseils</b><time datetime="2026-07-09">9 juillet 2026</time></p><h3><a href="tank-size.html">Quelle taille de réservoir choisir ?</a></h3><p>Comptez les habitants, puis ajoutez le jardin.</p></article></div></div></section>
+<section class="section tight"><div class="container"><div class="head-row"><h2>Ça fait des vagues</h2><a class="btn" href="newsfeed.html">Tous les articles</a></div><div class="posts"><article class="post"><a class="shot cut" href="tank-size.html" data-soon="Cet article aura la même mise en page que le guide des réservoirs" data-href="tank-size.html" data-label="Voir l’exemple" tabindex="-1" aria-hidden="true" style="background:#EAF6FA"><img src="../assets/img/akeron-magnesium-chlorinator.webp" alt="Électrolyseur au magnésium Akeron et sa cellule" width="800" height="600" loading="lazy"></a><div class="about"><p class="when"><b>Conseils</b><time datetime="2026-09-15">15 septembre 2026</time></p><h3><a href="tank-size.html" data-soon="Cet article aura la même mise en page que le guide des réservoirs" data-href="tank-size.html" data-label="Voir l’exemple">Et si votre piscine passait au magnésium ?</a></h3><p>Une eau plus douce, proche de l’eau de source.</p></div></article><article class="post"><a class="shot art" href="tank-size.html" data-soon="Cet article aura la même mise en page que le guide des réservoirs" data-href="tank-size.html" data-label="Voir l’exemple" tabindex="-1" aria-hidden="true" style="background:#A9E4EC"><img src="../assets/art/cat-water.svg" alt="" width="800" height="600" loading="lazy"></a><div class="about"><p class="when"><b>Idées</b><time datetime="2026-09-08">8 septembre 2026</time></p><h3><a href="tank-size.html" data-soon="Cet article aura la même mise en page que le guide des réservoirs" data-href="tank-size.html" data-label="Voir l’exemple">Une maison qui prend soin de son eau</a></h3><p>Soleil, eau de pluie et pompes qui travaillent ensemble.</p></div></article><article class="post"><a class="shot art" href="tank-size.html" tabindex="-1" aria-hidden="true" style="background:#8FCBEA"><img src="../assets/art/tanks.svg" alt="" width="800" height="600" loading="lazy"></a><div class="about"><p class="when"><b>Conseils</b><time datetime="2026-07-09">9 juillet 2026</time></p><h3><a href="tank-size.html">Quelle taille de réservoir choisir ?</a></h3><p>Comptez les habitants, puis ajoutez le jardin.</p></div></article></div></div></section>
 <div style="background:#FFFFFF" aria-hidden="true"><svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="#FFFBEF" d="M0 38C180 0 330 6 520 34S880 78 1080 40S1350 6 1440 26V90H0Z"/><path fill="#FFF6DC" d="M0 58C150 84 330 82 520 56S860 22 1060 52S1340 88 1440 58V91H0Z"/></svg></div>
 <!-- Section: Pool Shops -->
 <section class="section bg-sand" id="shops">
@@ -758,9 +779,9 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
     </div>
     <div class="foot">
       <div><p>Nabridas fabrique et fournit piscines, réservoirs et équipements pour l’eau à Maurice et dans l’océan Indien.</p><img class="er" src="../assets/img/er-group-brand-white.webp" alt="Une marque du groupe ER" width="732" height="229" loading="lazy"></div>
-      <div><h3>Boutique</h3><ul><li><a href="pools.html">Piscines et spas</a></li><li><a href="shop.html?cat=cleaners">Nettoyeurs de piscine</a></li><li><a href="shop.html?cat=equipment">Équipements de piscine</a></li><li><a href="shop.html?cat=tanks">Réservoirs</a></li><li><a href="catalogue.html">Catalogue</a></li></ul></div>
-      <div><h3>Aide</h3><ul><li><a href="faq.html">FAQ</a></li><li><a href="services.html">Services</a></li><li><a href="pool-shops.html">Pool Shops</a></li><li><a href="newsfeed.html">Actualités</a></li><li><a href="about.html">À propos</a></li><li><a href="#" data-soon="La politique de confidentialité fera partie du site final, pas de cette maquette">Confidentialité</a></li></ul></div>
-      <div><h3>Nous parler</h3><ul><li><a href="contact.html">Nous contacter</a></li><li><a href="tel:+2302332702">+230 233 2702</a></li><li><a href="mailto:info@nabridas.mu">info@nabridas.mu</a></li><li>La Joliette, Petite Rivière</li></ul></div>
+      <div><h2>Boutique</h2><ul><li><a href="pools.html">Piscines et spas</a></li><li><a href="shop.html?cat=cleaners">Nettoyeurs de piscine</a></li><li><a href="shop.html?cat=equipment">Équipements de piscine</a></li><li><a href="shop.html?cat=tanks">Réservoirs</a></li><li><a href="catalogue.html">Catalogue</a></li></ul></div>
+      <div><h2>Aide</h2><ul><li><a href="faq.html">FAQ</a></li><li><a href="services.html">Services</a></li><li><a href="pool-shops.html">Pool Shops</a></li><li><a href="newsfeed.html">Actualités</a></li><li><a href="about.html">À propos</a></li><li><a href="#" data-soon="La politique de confidentialité fera partie du site final, pas de cette maquette">Confidentialité</a></li></ul></div>
+      <div><h2>Nous parler</h2><ul><li><a href="contact.html">Nous contacter</a></li><li><a href="tel:+2302332702">+230 233 2702</a></li><li><a href="mailto:info@nabridas.mu">info@nabridas.mu</a></li><li>La Joliette, Petite Rivière</li></ul></div>
     </div>
     <div class="legal"><p>© 2026 Nabridas. Maquette : les prix affichés sont fictifs.</p><p>Site web par <a href="https://x27.studio/?ref=nabridas">X27 Studio</a></p></div>
   </div>
