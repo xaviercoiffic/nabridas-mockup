@@ -593,6 +593,14 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
 @media(max-width:1240px){.thumbs li{flex-basis:calc((100% - 3*var(--gap))/4)}}
 @media(max-width:1024px){.story-cols{flex-direction:column}.toc{position:static;flex:none;width:100%;padding:1.4rem;border-radius:var(--radius);background:var(--colour-tint)}.leaf.l{display:none}.leaf.r{flex-basis:100%}.leaf-turn.one{left:0;width:100%;transform-origin:0 50%}}
 @media(max-width:767px){html[lang=fr] .page-hero:has(.float.dodo) .lead{padding-bottom:3.4rem}.story-body blockquote{font-size:1.6rem}.byl:last-child{display:none}.book-bar{flex-wrap:wrap}.book-bar .btn{width:100%;margin:.3rem 0 0}.thumbs li{flex-basis:calc((100% - var(--gap))/2)}.cat-head .btn{margin-bottom:.4rem}.cat-band>img{width:66%;top:auto;margin:0;bottom:2rem;right:8%}}
+/* Iteration 2: the dodo and the waterline show on the first screen of a laptop */
+@media(min-width:1025px) and (min-aspect-ratio:3/2){
+  .hero .container{padding-top:max(6.2rem,min(10vw,12.5vh))}.hero h1{font-size:min(var(--fs-h1),15.2vh)}.hero .script{font-size:min(clamp(1.8rem,2.7vw,3.4rem),4.4vh);margin-bottom:.3em}
+  .hero .lead{margin:min(1.7rem,2.7vh) auto min(1.5rem,2.2vh)}.hero .scene{margin-top:clamp(-27.4vw,calc(51vh - 56vw),-20.5vw)}
+}
+/* Iteration 3: results first when someone arrives from a search or a category */
+.page-hero.narrowed .buoy,.page-hero.narrowed .lead{display:none}.page-hero.narrowed .container{padding-top:clamp(6.6rem,7.6vw,10rem);padding-bottom:.4rem}.page-hero.narrowed h1{font-size:var(--fs-h2)}
+.crumbs[hidden]{display:none}#co-done{padding-top:clamp(4.5rem,6vw,7rem)}#co-done img{width:min(24rem,70%,44vh)}
 /* Iteration 1: close the gaps */
 .promo.last{flex:1 1 0!important;min-width:min(100%,14rem);min-height:20rem}.promo.last h2{max-width:none}.promo.last img{position:static;width:min(78%,17rem);height:auto;margin:auto;rotate:-4deg;border-radius:.5rem;box-shadow:0 1.2rem 2rem -1rem rgba(14,47,86,.5)}
 .then{margin-top:clamp(1.6rem,2.6vw,3.4rem);max-width:36rem}.then img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--radius-lg)}.then figcaption{margin-top:.7rem;font-size:.95rem}
