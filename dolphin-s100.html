@@ -227,7 +227,7 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 .site-footer{padding:clamp(3rem,5vw,6.5rem) 0 2rem}
 .news{display:flex;gap:3rem;align-items:flex-end;justify-content:space-between;margin-bottom:clamp(3rem,5vw,6rem)}
 .news .deco{flex:none;width:clamp(6rem,10vw,14rem);align-self:center;margin-left:auto;margin-right:auto}
-.news form{flex:0 1 28rem}
+.news form{flex:0 1 28rem}.foot-logo{flex:0 1 44%;display:block}.foot-logo img{width:100%;height:auto;display:block}
 .field label{display:block;font-weight:700;margin-bottom:.45rem}
 .field input,.field select,.field textarea{width:100%;min-height:3.4rem;border-radius:1rem;border:2px solid #7F92AC;background-color:#fff;color:var(--colour-text);padding:.7rem 1.1rem;transition:border-color .2s}
 .field input:hover,.field select:hover{border-color:var(--colour-text)}
@@ -362,7 +362,7 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
   .finder,.pdp,.split,.shops,.basket{flex-direction:column;align-items:stretch}
   .finder>div,.pdp .media,.pdp .info,.shops .map,.shops .list,.split>*,.basket>.col{flex:none!important;width:100%}
   .finder .deco{width:2.3rem;bottom:calc(100% - 3.6rem);right:9%}
-  .news .deco{display:none}.news .h1{white-space:nowrap}.foot{flex-wrap:wrap}.foot>div{flex:1 1 26%}.foot>div:first-child{flex:1 1 100%}
+  .news .deco{display:none}.foot{flex-wrap:wrap}.foot>div{flex:1 1 26%}.foot>div:first-child{flex:1 1 100%}
   .shops .list{align-self:auto}
   .shops .map .deco{right:1.2rem;bottom:-1.4rem}
   .summary{position:static}
@@ -398,7 +398,7 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
   .fact b{font-size:2.9rem;flex:0 0 7.4rem}.fact span{margin:0;font-size:1rem}
   .shops .map>img:first-child{height:24rem}
   .team{flex:none}.quote{gap:1.6rem}
-  .news{gap:1.6rem}.news form{flex:none}.inline{flex-direction:column}
+  .news{gap:2.2rem}.foot-logo{flex:none;width:82%}.news form{flex:none}.inline{flex-direction:column}
   .foot{flex-wrap:wrap;gap:1.8rem 1.2rem}.foot>div{flex:1 1 40%}.foot>div:first-child{flex:1 1 100%}
   .page-hero .container{flex-direction:column;align-items:stretch;gap:0}
   .page-hero .buoy{width:44vw;margin:-.5rem 0 -1.6rem auto}
@@ -427,7 +427,7 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 .phero .art-in{flex:0 1 42%;min-width:0;width:42%}.phero .art-in.tall{flex-basis:32%;width:32%;margin-right:4%}
 .phero.plain>.container:first-child{padding-bottom:0}.phero.plain h1{max-width:13ch}.phero.plain>.container+.container{padding-top:clamp(1rem,1.6vw,2rem);padding-bottom:0}
 .wide{width:100%;border-radius:var(--radius-lg);overflow:hidden}.wide img{width:100%;aspect-ratio:21/10;max-height:80vh;object-fit:cover;object-position:50% 70%}
-.peach-half{height:clamp(3rem,5vw,6rem);margin-bottom:clamp(-6rem,-5vw,-3rem)}.peach-half+.container .facts{margin-top:0}
+.peach-half{height:clamp(3rem,5vw,6rem);margin-bottom:clamp(-6rem,-5vw,-3rem)}.peach-half+.container .facts{margin-top:0;border-top-left-radius:0;border-top-right-radius:0}.phero.plain .wide{border-bottom-left-radius:0;border-bottom-right-radius:0}
 .trio{flex:0 0 42%;display:flex;gap:var(--gap);align-items:center}
 .trio img{flex:1;min-width:0;width:0;aspect-ratio:1/2.1;object-fit:cover;border-radius:99rem}
 .trio img:nth-child(2){margin-top:3.4rem}.trio img:nth-child(1){margin-bottom:2rem}
@@ -485,6 +485,10 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 .spot.photo{padding:0;overflow:hidden;min-height:20rem}.spot.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 14%}
 .bigtel a{display:block;font-weight:800;font-size:clamp(1.6rem,2.7vw,4.2rem);letter-spacing:-.04em;line-height:1.3;text-decoration-thickness:3px;text-underline-offset:.18em;width:max-content;max-width:100%}
 
+/* Contact */
+.where{border-top:2px solid rgba(14,47,86,.22);max-width:32rem}.where div{display:flex;gap:1.5rem;padding:.9rem 0;border-bottom:2px solid rgba(14,47,86,.22)}.where dt{flex:0 0 7.5rem;font-weight:800}.where dd{font-weight:500}
+.doors{display:flex;gap:var(--gap);margin-top:clamp(1.6rem,2.6vw,3.6rem)}.door{flex:1;min-width:0;border-radius:var(--radius-lg);padding:clamp(1.4rem,2.2vw,3rem);text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:1.4rem}.door img{width:100%;height:clamp(11rem,17vw,26rem);object-fit:contain;transition:scale .6s var(--ease)}.door:hover img{scale:1.05}.door h3{font-size:clamp(1.6rem,2.2vw,3.4rem);letter-spacing:-.04em;line-height:1.05;margin-bottom:.4rem}.door:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.16em}
+
 /* FAQ */
 .faq{display:flex;gap:clamp(2rem,5vw,7rem);align-items:flex-start}.faq>div{flex:1;min-width:0}
 .topics{flex:0 0 clamp(14rem,20vw,24rem);position:sticky;top:7rem;display:flex;flex-direction:column;gap:.5rem}.topics a{text-decoration:none;font-weight:700;padding:.8rem 1.2rem;border-radius:1.1rem;background:var(--colour-tint);transition:background .25s}.topics a:hover{background:#D3EDF4}.topics a[aria-current]{background:var(--colour-text);color:#fff}
@@ -508,7 +512,7 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 @keyframes drain{from{transform:none}to{transform:translateY(-100%)}}
 /* Hero entrance */
 .js .hero .container>*,.js .enter>*,.js .page-hero .container>div:first-child>*,.js .pool-head>*,.js .pdp .info>*{animation:up .9s var(--ease) calc(var(--in,.05s) + var(--n,0)*.09s) both}
-.js .art-in,.js .trio,.js .pool-hero .photo,.js .pdp .stage,.js .wide,.js .hero .scene{animation:up 1.1s var(--ease) calc(var(--in,.05s) + .18s) both}
+.js .art-in,.js .trio,.js .pool-hero .photo,.js .pdp .stage,.js .wide,.js .peach-half+.container .facts,.js .hero .scene{animation:up 1.1s var(--ease) calc(var(--in,.05s) + .18s) both}
 .arriving{--in:.4s}
 .js :is(.hero .container,.enter,.page-hero .container>div,.pool-head,.pdp .info)>:nth-child(2){--n:1}.js :is(.hero .container,.enter,.page-hero .container>div,.pool-head,.pdp .info)>:nth-child(3){--n:2}.js :is(.hero .container,.enter,.page-hero .container>div,.pool-head,.pdp .info)>:nth-child(n+4){--n:3}
 @keyframes up{from{opacity:0;transform:translateY(2.4rem)}to{opacity:1;transform:none}}
@@ -541,6 +545,7 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
   .phero>.container{padding-top:7.4rem;gap:1.6rem}.phero h1{font-size:15.6vw}
   .range{position:relative;top:auto!important;flex-direction:column-reverse;min-height:0}.range .ph{flex:none;height:62vw}.range .t{flex:none;padding:1.4rem .8rem .8rem}.range .models{margin:0 0 1.4rem;padding-top:1.2rem}
   .svc,.svc:nth-child(even){flex-direction:column;align-items:stretch;gap:1.4rem}.svc .art{flex:none}
+  .doors{flex-direction:column}.door{flex-direction:row;align-items:center;gap:1.1rem}.door img{width:6.5rem;height:6.5rem;flex:none}.where div{flex-direction:column;gap:.1rem}.where dt{flex:none}
   .why{flex-direction:column}.spot{flex-basis:100%}.wide img{aspect-ratio:4/5;object-position:38% 50%}
   .band{padding-bottom:62vw}.band>img{width:62%;height:auto;max-height:54vw;right:5%;bottom:1.2rem}
   .fp span{padding:0 1rem}.water img{width:15cqw}
@@ -557,7 +562,7 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
 <header class="site-header">
   <div class="bar">
     <a class="logo" href="index.html"><img src="assets/img/nabridas-logo.svg" alt="Nabridas home" width="148" height="34"></a>
-    <nav aria-label="Main"><ul class="nav-links" id="nav"><li><a href="shop.html">Shop</a></li><li><a href="pools.html">Pools</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="pool-shops.html">Pool Shops</a></li><li class="only-mobile"><a class="btn" href="index.html#finder">Get a pool quote</a></li></ul></nav>
+    <nav aria-label="Main"><ul class="nav-links" id="nav"><li><a href="shop.html">Shop</a></li><li><a href="pools.html">Pools</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="pool-shops.html">Pool Shops</a></li><li><a href="contact.html">Contact</a></li><li class="only-mobile"><a class="btn" href="index.html#finder">Get a pool quote</a></li></ul></nav>
     <div class="head-actions">
       <a class="basket-link" href="basket.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18l-2 11H5L3 9ZM8 9l3-6M16 9l-3-6"/></svg><span class="count">0</span></a>
       <a class="btn btn-sm" href="index.html#finder">Get a pool quote</a>
@@ -614,14 +619,14 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
 <footer class="site-footer bg-navy on-dark">
   <div class="container">
     <div class="news">
-      <p class="h1">Stay in<br>the swim.</p><img class="deco" src="assets/art/fish-coral.svg" alt="" width="200" height="110" loading="lazy">
+      <a class="foot-logo" href="index.html"><img src="assets/img/nabridas-logo-white.svg" alt="Nabridas home" width="1082" height="245" loading="lazy"></a><img class="deco" src="assets/art/fish-coral.svg" alt="" width="200" height="110" loading="lazy">
       <form data-done="Thank you. This is a mockup, so nobody was subscribed."><div class="field"><label for="news">Offers and pool tips by email</label><div class="inline"><input id="news" type="email" required autocomplete="email" placeholder="you@example.com"><button class="btn btn-sun">Subscribe</button></div></div></form>
     </div>
     <div class="foot">
       <div><p>Nabridas makes and supplies pools, tanks and water equipment in Mauritius and the Indian Ocean. Part of ER Group.</p></div>
       <div><h3>Shop</h3><ul><li><a href="pools.html">Pools and spas</a></li><li><a href="shop.html?cat=cleaners">Pool cleaners</a></li><li><a href="shop.html?cat=equipment">Pool equipment</a></li><li><a href="shop.html?cat=tanks">Tanks</a></li></ul></div>
       <div><h3>Help</h3><ul><li><a href="faq.html">FAQ</a></li><li><a href="services.html">Services</a></li><li><a href="pool-shops.html">Pool Shops</a></li><li><a href="about.html">About us</a></li><li><a href="#" data-soon="Privacy policy is part of the full build, not this mockup">Privacy policy</a></li></ul></div>
-      <div><h3>Talk to us</h3><ul><li><a href="tel:+2302332702">+230 233 2702</a></li><li><a href="mailto:info@nabridas.mu">info@nabridas.mu</a></li><li>La Joliette, Petite Rivière</li></ul></div>
+      <div><h3>Talk to us</h3><ul><li><a href="contact.html">Contact us</a></li><li><a href="tel:+2302332702">+230 233 2702</a></li><li><a href="mailto:info@nabridas.mu">info@nabridas.mu</a></li><li>La Joliette, Petite Rivière</li></ul></div>
     </div>
     <div class="legal"><p>© 2026 Nabridas. Design mockup: prices shown are samples.</p><p>Website by <a href="https://x27.studio/?ref=nabridas">X27 Studio</a></p></div>
   </div>
@@ -704,8 +709,8 @@ const cf=$('#coform');if(cf){if(new URLSearchParams(location.search).has('sample
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,root=document.documentElement;
 if(!calm){
   /* Entrance: tag blocks, stagger neighbours */
-  const T='main h2:not(.sr),.cat,.step,.products:not(.shopgrid)>.product,.facts,.bigspec,.kit,.quote,.team,.map,.shops details,.why li,.svc .art,.svc .t>:not(h2),.tl li,.people li,.crew,.band,.spot,.fgroup details,.specs tr,.foot-row .plot,.foot-row .lead,.fp,.sheet,.finder .tabs,.finder .show,.news,.foot>div';
-  $$(T).filter(e=>!e.closest('.shopgrid,.floaty,.basket-top,.range,.summary,.panel,.config')&&!e.parentElement.closest('.reveal')).forEach(e=>e.classList.add('reveal'));
+  const T='main h2:not(.sr),.cat,.step,.products:not(.shopgrid)>.product,.facts,.bigspec,.kit,.quote,.team,.map,.shops details,.why li,.svc .art,.svc .t>:not(h2),.tl li,.people li,.crew,.band,.spot,.door,.fgroup details,.specs tr,.foot-row .plot,.foot-row .lead,.fp,.sheet,.finder .tabs,.finder .show,.news,.foot>div';
+  $$(T).filter(e=>!e.closest('.shopgrid,.floaty,.basket-top,.range,.summary,.panel,.config')&&!e.matches('.peach-half+.container .facts')&&!e.parentElement.closest('.reveal')).forEach(e=>e.classList.add('reveal'));
   $$('.reveal').forEach(e=>{const s=[...e.parentElement.children].filter(x=>x.classList.contains('reveal'));e.style.setProperty('--d',Math.min(s.indexOf(e),5)*.08+'s')});
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;io.unobserve(t);t.classList.add('in');setTimeout(()=>{t.classList.remove('reveal','in');t.style.removeProperty('--d')},1600)}),{threshold:.05,rootMargin:'0px 0px -6%'});
   $$('.reveal').forEach(e=>io.observe(e));
