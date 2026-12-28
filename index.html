@@ -127,6 +127,8 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 .float{position:absolute;z-index:3;pointer-events:none;animation:bob 5s ease-in-out infinite alternate}
 @keyframes bob{from{transform:translateY(-6px) rotate(-1.5deg)}to{transform:translateY(8px) rotate(2deg)}}
 .hero .dodo{width:21vw;left:41%;bottom:.5vw}
+/* The scene melts into the water below, wherever the scroll drift has moved it */
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:clamp(2.2rem,4.4vw,7rem);z-index:4;pointer-events:none;background:linear-gradient(to bottom,rgba(56,188,211,0),rgba(56,188,211,.55) 45%,#38BCD3 88%)}
 
 /* Section headings */
 .head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;margin-bottom:clamp(2rem,3.4vw,4rem)}
@@ -340,6 +342,8 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 .total+.sample{text-align:right}
 .form{display:flex;flex-direction:column;gap:1rem;margin-top:1.4rem}.pair{display:flex;gap:.9rem}.pair>*{flex:1;min-width:0}
 .col .btn{width:100%;margin-top:1.4rem}
+/* Basket: equal cards, spare space sits above the form so both buttons line up */
+#basket{align-items:stretch}#basket .col:not([hidden]){display:flex;flex-direction:column}#buy-lines,#quote-lines{margin-bottom:auto}#buy-lines+.field{margin-top:20px}#basket .sample{align-self:flex-end}
 .empty{text-align:center;padding:0 0 2rem}.empty img{width:min(24rem,70%);margin:0 auto 1.5rem}.empty h2{margin-bottom:1.6rem}.empty .btns{justify-content:center}
 .empty[hidden]{display:none}
 
@@ -784,7 +788,7 @@ if(!calm){
   /* Waves */
   const wo=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('live',e.isIntersecting)));$$('.wave').forEach(w=>wo.observe(w));
   /* Scrolling effects: x and y in px, r in degrees, z as extra scale. top = measured from the top of the page */
-  const FX=[['.hero .scene',{y:70,top:1}],['.hero .dodo',{x:150,y:36,top:1}],['.page-hero .buoy',{x:60,y:40,top:1}],['.art-in',{y:50,top:1}],['.trio img:nth-child(1)',{y:-46,top:1}],['.trio img:nth-child(2)',{y:40,top:1}],['.trio img:nth-child(3)',{y:-80,top:1}],['.head-row .deco',{x:-46}],['.news .deco',{x:-70}],['.map .deco,.crew .deco',{r:40}],['.story>img,.wide img',{z:.09}],['.svc .art img,.step img',{y:-16}],['.floaty .buoy',{x:-50}],['.band>img',{y:-18}]];
+  const FX=[['.hero .scene',{y:18,top:1}],['.hero .dodo',{x:150,top:1}],['.page-hero .buoy',{x:60,y:40,top:1}],['.art-in',{y:50,top:1}],['.trio img:nth-child(1)',{y:-46,top:1}],['.trio img:nth-child(2)',{y:40,top:1}],['.trio img:nth-child(3)',{y:-80,top:1}],['.head-row .deco',{x:-46}],['.news .deco',{x:-70}],['.map .deco,.crew .deco',{r:40}],['.story>img,.wide img',{z:.09}],['.svc .art img,.step img',{y:-16}],['.floaty .buoy',{x:-50}],['.band>img',{y:-18}]];
   const it=FX.flatMap(([s,o])=>$$(s).map(el=>({el,o,c:0}))),tl=$('.tl');let run=0,fill=0;
   const cl=v=>Math.max(-1,Math.min(1,v));
   const tick=()=>{const vh=innerHeight,k=innerWidth<768?.45:1,kx=innerWidth<768?0:1;let busy=0;
