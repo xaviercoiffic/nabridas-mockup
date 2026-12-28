@@ -8,6 +8,8 @@
 <meta name="description" content="Collect your pool equipment from a Nabridas Pool Shop. Enter your details, choose a shop and confirm your order.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://nabridas.mu/checkout/">
+<link rel="alternate" hreflang="en" href="https://nabridas.mu/checkout/">
+<link rel="alternate" hreflang="fr" href="https://nabridas.mu/fr/checkout/">
 <meta property="og:title" content="Checkout | Nabridas Mauritius">
 <meta property="og:description" content="Collect your pool equipment from a Nabridas Pool Shop. Enter your details, choose a shop and confirm your order.">
 <meta property="og:image" content="https://nabridas.mu/wp-content/uploads/2026/09/nabridas-og-default-1200x630.jpg">
@@ -96,7 +98,7 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 .bar{pointer-events:auto;display:flex;align-items:center;gap:2rem;height:4.25rem;padding:0 .7rem 0 1.75rem;border-radius:999px;background:#fff;box-shadow:0 .75rem 2rem -1rem rgba(14,47,86,.35)}
 .logo{padding:.4rem 0}.logo img{width:9.25rem}
 .site-header nav{margin-left:auto}
-.nav-links{display:flex;gap:1.9rem;list-style:none}
+.nav-links{display:flex;align-items:center;gap:1.9rem;list-style:none}
 .nav-links a{text-decoration:none;font-weight:700;padding:.6rem 0}
 .nav-links a:not(.btn):hover,.nav-links a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.45em;text-decoration-color:var(--colour-accent)}
 .head-actions{display:flex;align-items:center;gap:.5rem}
@@ -229,7 +231,7 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 .site-footer{padding:clamp(3rem,5vw,6.5rem) 0 2rem}
 .news{display:flex;gap:3rem;align-items:flex-end;justify-content:space-between;margin-bottom:clamp(3rem,5vw,6rem)}
 .news .deco{flex:none;width:clamp(6rem,10vw,14rem);align-self:center;margin-left:auto;margin-right:auto}
-.news form{flex:0 1 28rem}.foot-logo{flex:0 1 44%;display:block}.foot-logo img{width:100%;height:auto;display:block}
+.news form{flex:0 1 28rem}.foot-logo{flex:0 1 44%;display:block}.er{display:block;width:clamp(10rem,12vw,17rem);height:auto;margin-top:1.6rem}.foot-logo img{width:100%;height:auto;display:block}
 .field label{display:block;font-weight:700;margin-bottom:.45rem}
 .field input,.field select,.field textarea{width:100%;min-height:3.4rem;border-radius:1rem;border:2px solid #7F92AC;background-color:#fff;color:var(--colour-text);padding:.7rem 1.1rem;transition:border-color .2s}
 .field input:hover,.field select:hover{border-color:var(--colour-text)}
@@ -353,11 +355,11 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 
 @media(min-width:1025px){.shopgrid .product{flex-basis:calc((100% - 2*var(--gap))/3)}.shopgrid .promo{flex-basis:calc((200% - var(--gap))/3)}}
 @media(min-width:1900px){.shopgrid .product{flex-basis:calc((100% - 3*var(--gap))/4)}.shopgrid .promo{flex-basis:calc((100% - var(--gap))/2)}}
-@media(min-width:1025px) and (max-width:1300px){.product .btn{width:100%}}
+@media(min-width:1025px) and (max-width:1439px){.product .btn{width:100%}.bar{gap:1.1rem;padding-left:1.4rem}.nav-links{gap:clamp(.8rem,1.4vw,1.4rem);font-size:.95rem}.head-actions .btn{padding-inline:1rem}}
 @media(max-width:1024px){
   .nav-toggle{display:block}.site-header nav{margin:0}.head-actions{margin-left:auto}.head-actions>.btn{display:none}
   .bar{padding-left:1.4rem}
-  .nav-links{display:none;pointer-events:auto;position:fixed;inset:0;z-index:-1;background:var(--colour-secondary);flex-direction:column;gap:0;padding:7rem var(--pad) 2rem;overflow:auto}
+  .nav-links{display:none;align-items:stretch;pointer-events:auto;position:fixed;inset:0;z-index:-1;background:var(--colour-secondary);flex-direction:column;gap:0;padding:7rem var(--pad) 2rem;overflow:auto}
   .nav-links.open{display:flex}
   .nav-links li:not(.only-mobile) a{display:block;font-size:2.5rem;font-weight:800;letter-spacing:-.04em;line-height:1.1;padding:.75rem 0}
   .only-mobile{display:block;margin-top:1.5rem}.only-mobile .btn{width:100%;padding:.8rem 1.9rem}
@@ -493,6 +495,26 @@ h3{font-size:var(--fs-h3);line-height:1.2;letter-spacing:-.02em}
 .where{border-top:2px solid rgba(14,47,86,.22);max-width:32rem}.where div{display:flex;gap:1.5rem;padding:.9rem 0;border-bottom:2px solid rgba(14,47,86,.22)}.where dt{flex:0 0 7.5rem;font-weight:800}.where dd{font-weight:500}
 .doors{display:flex;gap:var(--gap);margin-top:clamp(1.6rem,2.6vw,3.6rem)}.door{flex:1;min-width:0;border-radius:var(--radius-lg);padding:clamp(1.4rem,2.2vw,3rem);text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:1.4rem}.door img{width:100%;height:clamp(11rem,17vw,26rem);object-fit:contain;transition:scale .6s var(--ease)}.door:hover img{scale:1.05}.door h3{font-size:clamp(1.6rem,2.2vw,3.4rem);letter-spacing:-.04em;line-height:1.05;margin-bottom:.4rem}.door:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.16em}
 
+/* News */
+.posts{display:flex;flex-wrap:wrap;gap:clamp(2rem,3.4vw,4.5rem) var(--gap);margin-top:clamp(1.6rem,2.6vw,3.6rem)}.head-row+.posts{margin-top:0}
+.post{flex:0 0 calc((100% - 2*var(--gap))/3);min-width:0}.shot{display:grid;place-items:center;aspect-ratio:4/3;border-radius:var(--radius-lg);overflow:hidden;margin-bottom:1.1rem}.shot img{width:100%;height:100%;object-fit:cover;transition:scale .7s var(--ease)}.shot.art img{width:80%;height:76%;object-fit:contain}.shot.cut img{width:70%;height:80%;object-fit:contain;mix-blend-mode:multiply}.post:hover .shot img{scale:1.05}
+.when{display:flex;gap:.8rem;font-size:.95rem;margin-bottom:.35rem}.post h3{font-size:clamp(1.45rem,1.9vw,2.9rem);letter-spacing:-.035em;line-height:1.1;margin-bottom:.4rem;text-wrap:balance}.post h3 a{text-decoration:none}.post:hover h3 a{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.16em}
+.hol{border-radius:var(--radius-lg);padding:clamp(1.6rem,3.4vw,4.8rem);scroll-margin-top:7rem}.hol .lead{margin:.9rem 0 clamp(1.6rem,2.6vw,3rem)}.hol .cols{display:flex;gap:clamp(1.6rem,3.4vw,4.5rem)}.hol .cols>div{flex:1;min-width:0;display:flex;flex-direction:column}.hol h3{font-size:clamp(1.2rem,1.45vw,2.1rem);line-height:1.2;margin-bottom:.9rem;letter-spacing:-.025em}.hol dl{border-top:2px solid rgba(14,47,86,.2);margin-top:auto;flex:1 0 auto}.hol dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1rem;padding:.6rem 0;border-bottom:2px solid rgba(14,47,86,.2)}.hol dt{font-weight:500}.hol dd{font-weight:700}
+.prose{max-width:calc(46rem + 2*var(--pad));margin-inline:0}.prose>*+*{margin-top:1.4rem}.prose .ticks{margin-bottom:0}.prose+.container,.container+.prose{margin-top:clamp(2.6rem,5vw,6rem)}
+.phero:has(.crumbs) h1{font-size:clamp(3rem,6vw,9.5rem);margin-top:1rem}.phero .crumbs{padding:0}
+.sizes{list-style:none;display:flex;gap:var(--gap);margin-top:clamp(1.4rem,2.4vw,3rem)}.sizes li{flex:1;min-width:0;background:var(--colour-secondary);border-radius:var(--radius);padding:clamp(1rem,1.5vw,2rem);font-weight:500}.sizes b{display:block;white-space:nowrap;font-size:clamp(1.6rem,2.5vw,4rem);letter-spacing:-.045em;line-height:1.1;font-weight:800}.tk{display:flex;align-items:flex-end;justify-content:center;aspect-ratio:1;margin-bottom:1rem}.tk img{height:auto}
+
+/* Search: Elementor Search widget with live results, or JetSearch */
+.find{display:grid;place-items:center;width:2.85rem;height:2.85rem;border-radius:50%;border:0;background:var(--colour-tint);color:inherit;cursor:pointer;flex:none}.find:hover{background:#D3EDF4}.find svg{width:1.4rem}
+.search{position:fixed;inset:.9rem 0 auto;margin:0 auto;width:min(60rem,calc(100% - 2*var(--pad) + 1.5rem));max-width:none;max-height:calc(100dvh - 1.8rem);border:0;border-radius:2.1rem;padding:0;background:#fff;color:var(--colour-text);overflow:hidden;box-shadow:0 2rem 4rem -1.5rem rgba(14,47,86,.55)}
+.search[open]{display:flex;flex-direction:column;animation:drop .45s var(--ease)}.search::backdrop{background:rgba(14,47,86,.55);animation:dim .35s}
+@keyframes drop{from{opacity:0;transform:translateY(-1.4rem)}}@keyframes dim{from{opacity:0}}
+.search form{display:flex;align-items:center;gap:1rem;padding:.7rem .7rem .7rem 1.6rem;flex:none}.search form svg{width:1.6rem;flex:none}.search input{flex:1;min-width:0;border:0;background:none;color:inherit;font:inherit;font-weight:700;font-size:clamp(1.25rem,2vw,1.9rem);letter-spacing:-.03em;height:3rem;outline:0;-webkit-appearance:none;appearance:none}.search input::placeholder{color:var(--colour-text-muted);opacity:1}.search input::-webkit-search-cancel-button{display:none}.search form:focus-within{box-shadow:inset 0 -3px 0 var(--colour-aqua)}
+.shut{position:relative;width:2.85rem;height:2.85rem;border-radius:50%;border:0;background:var(--colour-text);cursor:pointer;flex:none}.shut span{position:absolute;left:.85rem;right:.85rem;top:calc(50% - 1.25px);height:2.5px;border-radius:3px;background:#fff;rotate:45deg}.shut span+span{rotate:-45deg}
+.found{overflow:auto;padding:.6rem 1.6rem 1.6rem}.found .cap{font-weight:700;margin:1rem 0 .5rem}.found .try{display:flex;flex-wrap:wrap;gap:.5rem}.found ul{list-style:none}
+.hit{display:flex;align-items:center;gap:1rem;padding:.55rem .6rem;margin:0 -.6rem;border-radius:1.1rem;text-decoration:none}.hit:hover,.hit:focus-visible{background:var(--colour-tint)}.hit img{width:3.9rem;height:3.9rem;object-fit:contain;border-radius:.9rem;background:var(--colour-tint);flex:none}.hit.photo img{object-fit:cover}.hit b{display:block;font-weight:700;font-size:1.1rem;line-height:1.25}.hit span span{font-size:.95rem;color:var(--colour-text-muted)}.hit .amt{margin-left:auto;font-weight:700;white-space:nowrap}.hit>span:first-of-type{min-width:0}
+.found .lost{display:flex;align-items:center;gap:1.6rem;padding:1.2rem 0 .4rem}.lost img{width:8rem;flex:none}.lost h2{font-size:1.7rem;letter-spacing:-.035em}.found .all{width:100%;margin-top:1.2rem}
+
 /* FAQ */
 .faq{display:flex;gap:clamp(2rem,5vw,7rem);align-items:flex-start}.faq>div{flex:1;min-width:0}
 .topics{flex:0 0 clamp(14rem,20vw,24rem);position:sticky;top:7rem;display:flex;flex-direction:column;gap:.5rem}.topics a{text-decoration:none;font-weight:700;padding:.8rem 1.2rem;border-radius:1.1rem;background:var(--colour-tint);transition:background .25s}.topics a:hover{background:#D3EDF4}.topics a[aria-current]{background:var(--colour-text);color:#fff}
@@ -536,6 +558,7 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
 .count.bump{animation:bump .5s var(--ease)}@keyframes bump{40%{transform:scale(1.35)}}
 
 @media(max-width:1024px){
+  .post{flex-basis:calc((100% - var(--gap))/2)}
   .nav-links.open{animation:soft .35s var(--ease)}
   .phero>.container{flex-direction:column;align-items:stretch}.phero .enter{flex:none}.phero .art-in{width:min(30rem,78%);flex:none;margin:0 auto}.phero .art-in.tall{width:min(22rem,64%);margin:0 auto}
   .trio{flex:none;max-width:36rem;width:100%;margin:0 auto}.trio img{aspect-ratio:1/1.7}
@@ -549,6 +572,8 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
   .phero>.container{padding-top:7.4rem;gap:1.6rem}.phero h1{font-size:15.6vw}
   .range{position:relative;top:auto!important;flex-direction:column-reverse;min-height:0}.range .ph{flex:none;height:62vw}.range .t{flex:none;padding:1.4rem .8rem .8rem}.range .models{margin:0 0 1.4rem;padding-top:1.2rem}
   .svc,.svc:nth-child(even){flex-direction:column;align-items:stretch;gap:1.4rem}.svc .art{flex:none}
+  .post{flex-basis:100%}.hol .cols{flex-direction:column}.hol dl{margin-top:0}.sizes{flex-direction:column;gap:.7rem}.sizes li{display:flex;align-items:center;gap:1rem;padding:.8rem 1.2rem}.sizes b{flex:1}.tk{width:5.4rem;flex:none;margin:0}
+  .bar{gap:.7rem;padding-left:1.1rem;padding-right:.6rem}.logo img{width:7.4rem}.head-actions{gap:.35rem}.basket-link{padding:0 .7rem;gap:.35rem}.search form{padding-left:1.1rem;gap:.7rem}.found{padding:.3rem 1.1rem 1.1rem}.lost img{width:5.5rem}
   .doors{flex-direction:column}.door{flex-direction:row;align-items:center;gap:1.1rem}.door img{width:6.5rem;height:6.5rem;flex:none}.where div{flex-direction:column;gap:.1rem}.where dt{flex:none}
   .why{flex-direction:column}.spot{flex-basis:100%}.wide img{aspect-ratio:4/5;object-position:38% 50%}
   .band{padding-bottom:62vw}.band>img{width:62%;height:auto;max-height:54vw;right:5%;bottom:1.2rem}
@@ -556,6 +581,37 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
   .topics a{flex:1 1 100%}
   .head-row .deco[src*=starfish]{display:none}
 }
+/* Language switch */
+.lang{display:flex;align-self:center;padding:.2rem;border-radius:99px;background:var(--colour-tint)}
+.nav-links .lang a,.nav-links .lang a[aria-current]{display:grid;place-items:center;min-width:2.25rem;height:2.1rem;padding:0 .4rem;border-radius:99px;font-size:.9rem;line-height:1;letter-spacing:0;text-decoration:none}
+.nav-links .lang a:hover{background:#fff}.nav-links .lang a[aria-current]{background:var(--colour-text);color:#fff}
+@media(min-width:1025px) and (max-width:1240px){.head-actions>.btn{display:none}}
+@media(max-width:1024px){.nav-links .lang{align-self:flex-start;margin-top:1rem;padding:.3rem;background:#fff}.nav-links li.lang a,.nav-links li.lang a[aria-current]{display:grid;min-width:4rem;height:2.9rem;padding:0;font-size:1.1rem;letter-spacing:0}}
+/* Article */
+.byl{margin-left:1rem}.byl::before{content:"";display:inline-block;width:.35em;height:.35em;border-radius:50%;background:currentColor;margin-right:1rem;vertical-align:.18em}
+.story-cols{display:flex;gap:clamp(2.5rem,6vw,9rem);align-items:flex-start}.toc{flex:0 0 clamp(14rem,19vw,24rem);position:sticky;top:7.5rem}.toc p{font-weight:800;margin-bottom:.6rem}.toc ol{list-style:none}.toc a{display:block;padding:.5rem 0;text-decoration:none;font-weight:600}.toc a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.3em;text-decoration-color:var(--colour-accent)}
+.story-body{flex:1;min-width:0;max-width:64rem}.story-body>p,.story-body>.ticks{max-width:42rem;font-size:clamp(1.0625rem,1.15vw,1.5rem);line-height:1.65}.story-body>p+p{margin-top:1.1em}.story-body>.lead{font-size:var(--fs-lead);line-height:1.45;font-weight:600}
+.story-body h2{font-size:clamp(2rem,3.4vw,5rem);margin:clamp(2.6rem,4.4vw,6rem) 0 1rem;scroll-margin-top:7rem}.story-body .ticks{margin:1.2rem 0}.story-body .sizes{margin:clamp(1.4rem,2vw,2.6rem) 0}
+.story-body .sizes li{padding:clamp(.8rem,1vw,1.5rem)}.story-body .sizes b{font-size:clamp(1.3rem,1.75vw,2.9rem)}
+.story-body blockquote{margin:clamp(1.8rem,3vw,4rem) 0;padding:clamp(1.5rem,2.6vw,3.6rem);border-radius:var(--radius-lg);background:#A9E4EC;font-size:clamp(1.6rem,2.6vw,4rem);line-height:1.12;font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+.story-body figure{margin:clamp(2rem,3.4vw,4.5rem) 0 0}.story-body figure img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--radius-lg)}.story-body figcaption{margin-top:.7rem;font-size:.95rem}
+.dims{width:100%;max-width:42rem;border-collapse:collapse;margin:1.6rem 0;font-size:1.0625rem}.dims th,.dims td{text-align:left;padding:.85rem 1rem .85rem 0;border-bottom:1.5px solid rgba(14,47,86,.16);font-variant-numeric:tabular-nums}.dims thead th{border-bottom-color:var(--colour-text)}
+.tip{margin-top:clamp(2rem,3.4vw,4.5rem);padding:clamp(1.5rem,2.6vw,3.4rem);border-radius:var(--radius-lg);background:var(--colour-surface-alt)}.tip h3{margin-bottom:.4rem}.tip p{max-width:42rem;font-size:1.0625rem}
+/* Catalogue */
+.cat-band>img{transform:rotate(-5deg);height:auto;width:35%;right:6%;bottom:0;top:0;margin:auto 0;border-radius:.7rem;box-shadow:0 1.6rem 2.6rem -1.2rem rgba(14,47,86,.5)}
+.phero.cat-top>.container:not(.cat-head){display:block;padding-top:clamp(1.6rem,2.4vw,3.2rem);padding-bottom:clamp(2.4rem,4vw,5rem)}.cat-head{flex-wrap:wrap;align-items:flex-end!important}.cat-head .enter{flex:1 1 60%}.phero .cat-head .lead{margin-bottom:0;max-width:none}.phero.cat-top h1{max-width:none}
+.book{perspective:2600px;outline-offset:.6rem;cursor:pointer;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none}
+.pages{position:relative;display:flex;transition:translate .82s cubic-bezier(.45,.05,.25,1);filter:drop-shadow(0 1.6rem 1.6rem rgba(14,47,86,.28))}.pages.first{translate:-25% 0}.pages.last{translate:25% 0}
+.leaf{flex:0 0 50%;aspect-ratio:1100/778;background:#fff}.leaf img,.leaf-turn img{display:block;width:100%;height:100%;object-fit:cover}.leaf.blank{visibility:hidden}
+.leaf-turn{position:absolute;top:0;width:50%;height:100%;transform-style:preserve-3d;z-index:2}.leaf-turn[hidden]{display:none}.leaf-turn.right{left:50%;transform-origin:0 50%}.leaf-turn.left{left:0;transform-origin:100% 50%}
+.leaf-turn img{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}.leaf-turn .back{transform:rotateY(180deg)}
+.book-bar{display:flex;align-items:center;justify-content:center;gap:.9rem;padding-top:clamp(1.4rem,2.2vw,2.6rem)}.book-bar p,.zoom-bar p{min-width:6.5rem;text-align:center;font-weight:800;font-variant-numeric:tabular-nums}.book-bar .btn{margin-left:.6rem}
+.rnd{display:grid;place-items:center;width:3.2rem;height:3.2rem;flex:none;border:0;border-radius:50%;background:var(--colour-text);color:#fff;cursor:pointer}.rnd svg{width:1.4rem}.rnd:disabled{opacity:.35;cursor:default}
+.thumbs{list-style:none;display:flex;flex-wrap:wrap;gap:clamp(1.2rem,2vw,2.4rem) var(--gap);margin-top:clamp(1.4rem,2.4vw,3rem)}.thumbs li{flex:0 0 calc((100% - 7*var(--gap))/8);min-width:0}.thumbs a{display:block;text-decoration:none;font-size:.95rem;line-height:1.3}.thumbs img{display:block;width:100%;height:auto;border-radius:.5rem;margin-bottom:.55rem;outline:1.5px solid rgba(14,47,86,.14);transition:translate .3s var(--ease)}.thumbs a:hover img{translate:0 -.3rem}.thumbs a[aria-current] img{outline:4px solid var(--colour-accent)}
+.zoomer{width:100vw;height:100dvh;max-width:none;max-height:none;padding:0;border:0;background:#A9E4EC;color:inherit}.zoomer[open]{display:flex;flex-direction:column}.zoom-bar{display:flex;align-items:center;justify-content:center;gap:.8rem;padding:.7rem;background:#fff}.zoom-in{flex:1;overflow:auto;padding:1rem}.zoom-in img{display:block;width:max(100%,75rem);max-width:none;height:auto;margin:auto}
+@media(max-width:1240px){.thumbs li{flex-basis:calc((100% - 3*var(--gap))/4)}}
+@media(max-width:1024px){.story-cols{flex-direction:column}.toc{position:static;flex:none;width:100%;padding:1.4rem;border-radius:var(--radius);background:var(--colour-tint)}.leaf.l{display:none}.leaf.r{flex-basis:100%}.leaf-turn.one{left:0;width:100%;transform-origin:0 50%}}
+@media(max-width:767px){html[lang=fr] .page-hero:has(.float.dodo) .lead{padding-bottom:3.4rem}.story-body blockquote{font-size:1.6rem}.byl:last-child{display:none}.book-bar{flex-wrap:wrap}.book-bar .btn{width:100%;margin:.3rem 0 0}.thumbs li{flex-basis:calc((100% - var(--gap))/2)}.cat-head .btn{margin-bottom:.4rem}.cat-band>img{width:66%;top:auto;margin:0;bottom:2rem;right:8%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -566,14 +622,20 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
 <header class="site-header">
   <div class="bar">
     <a class="logo" href="index.html"><img src="assets/img/nabridas-logo.svg" alt="Nabridas home" width="148" height="34"></a>
-    <nav aria-label="Main"><ul class="nav-links" id="nav"><li><a href="shop.html">Shop</a></li><li><a href="pools.html">Pools</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="pool-shops.html">Pool Shops</a></li><li><a href="contact.html">Contact</a></li><li class="only-mobile"><a class="btn" href="index.html#finder">Get a pool quote</a></li></ul></nav>
+    <nav aria-label="Main"><ul class="nav-links" id="nav"><li><a href="shop.html">Shop</a></li><li><a href="pools.html">Pools</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="pool-shops.html">Pool Shops</a></li><li><a href="newsfeed.html">News</a></li><li><a href="contact.html">Contact</a></li><li class="lang"><a href="checkout.html" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a><a href="fr/checkout.html" lang="fr" hreflang="fr" aria-label="Français">FR</a></li><li class="only-mobile"><a class="btn" href="index.html#finder">Get a pool quote</a></li></ul></nav>
     <div class="head-actions">
+      <button class="find" type="button" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
       <a class="basket-link" href="basket.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18l-2 11H5L3 9ZM8 9l3-6M16 9l-3-6"/></svg><span class="count">0</span></a>
       <a class="btn btn-sm" href="index.html#finder">Get a pool quote</a>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
     </div>
   </div>
 </header>
+<dialog class="search" id="search" aria-label="Search">
+  <form role="search" action="shop.html"><label class="sr" for="sq">Search products and pages</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="sq" name="q" type="search" autocomplete="off" placeholder="What are you looking for?"><button type="button" class="shut" aria-label="Close search"><span></span><span></span></button></form>
+  <p class="sr" role="status" id="sstat"></p>
+  <div class="found" id="sres"></div>
+</dialog>
 <main id="main">
 
 <!-- Section: Checkout -->
@@ -597,64 +659,97 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
       <form data-done="Thank you. This is a mockup, so nobody was subscribed."><div class="field"><label for="news">Offers and pool tips by email</label><div class="inline"><input id="news" type="email" required autocomplete="email" placeholder="you@example.com"><button class="btn btn-sun">Subscribe</button></div></div></form>
     </div>
     <div class="foot">
-      <div><p>Nabridas makes and supplies pools, tanks and water equipment in Mauritius and the Indian Ocean. Part of ER Group.</p></div>
-      <div><h3>Shop</h3><ul><li><a href="pools.html">Pools and spas</a></li><li><a href="shop.html?cat=cleaners">Pool cleaners</a></li><li><a href="shop.html?cat=equipment">Pool equipment</a></li><li><a href="shop.html?cat=tanks">Tanks</a></li></ul></div>
-      <div><h3>Help</h3><ul><li><a href="faq.html">FAQ</a></li><li><a href="services.html">Services</a></li><li><a href="pool-shops.html">Pool Shops</a></li><li><a href="about.html">About us</a></li><li><a href="#" data-soon="Privacy policy is part of the full build, not this mockup">Privacy policy</a></li></ul></div>
+      <div><p>Nabridas makes and supplies pools, tanks and water equipment in Mauritius and the Indian Ocean.</p><img class="er" src="assets/img/er-group-brand-white.webp" alt="An ER brand" width="732" height="229" loading="lazy"></div>
+      <div><h3>Shop</h3><ul><li><a href="pools.html">Pools and spas</a></li><li><a href="shop.html?cat=cleaners">Pool cleaners</a></li><li><a href="shop.html?cat=equipment">Pool equipment</a></li><li><a href="shop.html?cat=tanks">Tanks</a></li><li><a href="catalogue.html">Catalogue</a></li></ul></div>
+      <div><h3>Help</h3><ul><li><a href="faq.html">FAQ</a></li><li><a href="services.html">Services</a></li><li><a href="pool-shops.html">Pool Shops</a></li><li><a href="newsfeed.html">Newsfeed</a></li><li><a href="about.html">About us</a></li><li><a href="#" data-soon="Privacy policy is part of the full build, not this mockup">Privacy policy</a></li></ul></div>
       <div><h3>Talk to us</h3><ul><li><a href="contact.html">Contact us</a></li><li><a href="tel:+2302332702">+230 233 2702</a></li><li><a href="mailto:info@nabridas.mu">info@nabridas.mu</a></li><li>La Joliette, Petite Rivière</li></ul></div>
     </div>
     <div class="legal"><p>© 2026 Nabridas. Design mockup: prices shown are samples.</p><p>Website by <a href="https://x27.studio/?ref=nabridas">X27 Studio</a></p></div>
   </div>
 </footer>
 <div class="toast" role="status" aria-live="polite"></div>
-<script>window.PRODUCTS={"dolphin-s100": {"name": "Dolphin S100", "cat": "cleaners", "kind": "Pool robot", "img": "assets/img/dolphin-s100-pool-robot.webp", "alt": "Dolphin S100 pool cleaning robot with blue tracks", "type": "buy", "price": 38900}, "saphir-7": {"name": "Saphir 7", "cat": "pools", "kind": "Fibreglass pool", "img": "assets/img/saphir-7-pool.webp", "alt": "Saphir 7 rectangular fibreglass pool set in a wooden deck", "type": "quote", "price": 0}, "invercaptain": {"name": "Aquagem InverCaptain", "cat": "equipment", "kind": "Inverter pump", "img": "assets/img/aquagem-invercaptain-pump.webp", "alt": "Black Aquagem InverCaptain inverter pool pump", "type": "buy", "price": 42500}, "led-par56": {"name": "LED PAR56 light", "cat": "equipment", "kind": "Pool light", "img": "assets/img/led-par56-pool-light.webp", "alt": "Round white LED PAR56 pool light", "type": "buy", "price": 4950}, "igarden-k40": {"name": "iGarden K40", "cat": "cleaners", "kind": "Pool robot", "img": "assets/img/igarden-k40-pool-robot.webp", "alt": "Black iGarden K40 cordless pool robot", "type": "buy", "price": 45900}, "topaze": {"name": "Topaze Infinity", "cat": "pools", "kind": "Infinity pool", "img": "assets/img/topaze-infinity-pool.webp", "alt": "Topaze infinity pool facing a green mountain", "type": "quote", "price": 0}, "sand-filter": {"name": "Emaux V series", "cat": "equipment", "kind": "Sand filter", "img": "assets/img/emaux-v-series-sand-filter.webp", "alt": "Emaux top mount sand filter", "type": "buy", "price": 18900}, "scuba-se": {"name": "Aiper Scuba SE", "cat": "cleaners", "kind": "Pool robot", "img": "assets/img/aiper-scuba-se-pool-robot.webp", "alt": "Grey Aiper Scuba SE cordless pool robot", "type": "buy", "price": 12900}, "vertical-tank": {"name": "Vertical water tank", "cat": "tanks", "kind": "Water tank", "img": "assets/img/vertical-water-tank.webp", "alt": "White Nabridas vertical water tank", "type": "quote", "price": 0}, "spa-3p": {"name": "Spa Aquachic 3P", "cat": "pools", "kind": "Spa", "img": "assets/img/spa-aquachic-3p.webp", "alt": "Aquachic three person spa in a garden", "type": "quote", "price": 0}, "mx6": {"name": "Zodiac MX6", "cat": "cleaners", "kind": "Suction cleaner", "img": "assets/img/zodiac-mx6-pool-cleaner.webp", "alt": "Blue and grey Zodiac MX6 pool cleaner", "type": "buy", "price": 24900}, "aquatal": {"name": "Aquatal 5020", "cat": "water", "kind": "Counter top filter", "img": "assets/img/aquatal-5020-water-filter.webp", "alt": "White Aquatal 5020 counter top water filter", "type": "buy", "price": 39900}, "akeron": {"name": "Akeron Magnesium", "cat": "equipment", "kind": "Chlorinator", "img": "assets/img/akeron-magnesium-chlorinator.webp", "alt": "Akeron magnesium chlorinator and cell", "type": "buy", "price": 64900}, "jetcom": {"name": "DAB Jetcom", "cat": "water", "kind": "Water pump", "img": "assets/img/dab-jetcom-water-pump.webp", "alt": "Black and green DAB Jetcom water pump", "type": "buy", "price": 11500}, "square-bar": {"name": "Aquachic Square Bar", "cat": "outdoor", "kind": "In-pool bar", "img": "assets/img/aquachic-square-bar.webp", "alt": "White Aquachic floating square bar", "type": "buy", "price": 14900}, "bernache-6": {"name": "Bernache 6", "cat": "pools", "kind": "Fibreglass pool", "img": "assets/img/bernache-6-pool.webp", "alt": "Bernache 6 pool surrounded by tropical plants", "type": "quote", "price": 0}, "bubble-cover": {"name": "Bubble cover", "cat": "equipment", "kind": "Pool cover", "img": "assets/img/bubble-cover.webp", "alt": "Rolled blue bubble cover for a pool", "type": "buy", "price": 7900}, "heat-pump": {"name": "Inverter heat pump", "cat": "equipment", "kind": "Pool heating", "img": "assets/img/inverter-heat-pump.webp", "alt": "Bronze coloured inverter heat pump", "type": "buy", "price": 89900}};
+<script>window.PRODUCTS={"dolphin-s100": {"name": "Dolphin S100", "cat": "cleaners", "kind": "Pool robot", "img": "assets/img/dolphin-s100-pool-robot.webp", "alt": "Dolphin S100 pool cleaning robot with blue tracks", "type": "buy", "price": 38900}, "saphir-7": {"name": "Saphir 7", "cat": "pools", "kind": "Fibreglass pool", "img": "assets/img/saphir-7-pool.webp", "alt": "Saphir 7 rectangular fibreglass pool set in a wooden deck", "type": "quote", "price": 0}, "invercaptain": {"name": "Aquagem InverCaptain", "cat": "equipment", "kind": "Inverter pump", "img": "assets/img/aquagem-invercaptain-pump.webp", "alt": "Black Aquagem InverCaptain inverter pool pump", "type": "buy", "price": 42500}, "led-par56": {"name": "LED PAR56 light", "cat": "equipment", "kind": "Pool light", "img": "assets/img/led-par56-pool-light.webp", "alt": "Round white LED PAR56 pool light", "type": "buy", "price": 4950}, "igarden-k40": {"name": "iGarden K40", "cat": "cleaners", "kind": "Pool robot", "img": "assets/img/igarden-k40-pool-robot.webp", "alt": "Black iGarden K40 cordless pool robot", "type": "buy", "price": 45900}, "topaze": {"name": "Topaze Infinity", "cat": "pools", "kind": "Infinity pool", "img": "assets/img/topaze-infinity-pool.webp", "alt": "Topaze infinity pool facing a green mountain", "type": "quote", "price": 0}, "sand-filter": {"name": "Emaux V series", "cat": "equipment", "kind": "Sand filter", "img": "assets/img/emaux-v-series-sand-filter.webp", "alt": "Emaux top mount sand filter", "type": "buy", "price": 18900}, "scuba-se": {"name": "Aiper Scuba SE", "cat": "cleaners", "kind": "Pool robot", "img": "assets/img/aiper-scuba-se-pool-robot.webp", "alt": "Grey Aiper Scuba SE cordless pool robot", "type": "buy", "price": 12900}, "vertical-tank": {"name": "Vertical water tank", "cat": "tanks", "kind": "Water tank", "img": "assets/img/vertical-water-tank.webp", "alt": "White Nabridas vertical water tank", "type": "quote", "price": 0}, "spa-3p": {"name": "Spa Aquachic 3P", "cat": "pools", "kind": "Spa", "img": "assets/img/spa-aquachic-3p.webp", "alt": "Aquachic three person spa in a garden", "type": "quote", "price": 0}, "mx6": {"name": "Zodiac MX6", "cat": "cleaners", "kind": "Suction cleaner", "img": "assets/img/zodiac-mx6-pool-cleaner.webp", "alt": "Blue and grey Zodiac MX6 pool cleaner", "type": "buy", "price": 24900}, "aquatal": {"name": "Aquatal 5020", "cat": "water", "kind": "Counter top filter", "img": "assets/img/aquatal-5020-water-filter.webp", "alt": "White Aquatal 5020 counter top water filter", "type": "buy", "price": 39900}, "akeron": {"name": "Akeron Magnesium", "cat": "equipment", "kind": "Chlorinator", "img": "assets/img/akeron-magnesium-chlorinator.webp", "alt": "Akeron magnesium chlorinator and cell", "type": "buy", "price": 64900}, "jetcom": {"name": "DAB Jetcom", "cat": "water", "kind": "Water pump", "img": "assets/img/dab-jetcom-water-pump.webp", "alt": "Black and green DAB Jetcom water pump", "type": "buy", "price": 11500}, "square-bar": {"name": "Aquachic Square Bar", "cat": "outdoor", "kind": "In-pool bar", "img": "assets/img/aquachic-square-bar.webp", "alt": "White Aquachic floating square bar", "type": "buy", "price": 14900}, "bernache-6": {"name": "Bernache 6", "cat": "pools", "kind": "Fibreglass pool", "img": "assets/img/bernache-6-pool.webp", "alt": "Bernache 6 pool surrounded by tropical plants", "type": "quote", "price": 0}, "bubble-cover": {"name": "Bubble cover", "cat": "equipment", "kind": "Pool cover", "img": "assets/img/bubble-cover.webp", "alt": "Rolled blue bubble cover for a pool", "type": "buy", "price": 7900}, "heat-pump": {"name": "Inverter heat pump", "cat": "equipment", "kind": "Pool heating", "img": "assets/img/inverter-heat-pump.webp", "alt": "Bronze coloured inverter heat pump", "type": "buy", "price": 89900}};window.SITE={"pages": [["Pool installation", "services.html#install", "Service", "We advise on the best spot, dig the hole, set the pool and tidy up to the finishing touches. Warranty on installation From excavation to finish Ready in as little as 2 to 3 weeks"], ["Lining and relining", "services.html#relining", "Service", "A tired pool gets a new skin. Fibreglass goes over bare concrete, or over the old lining. Adapts to most pool shapes Easy to repair Strong, glossy finish"], ["Roof waterproofing", "services.html#waterproofing", "Service", "The same fibreglass that keeps water in a pool keeps rain out of your house. No joints, no flames. 15-year warranty Flat roofs, balconies, terraces Three colours, anti-slip option"], ["Water engineering", "services.html#engineering", "Service", "Storage, pressure and clean water for hotels, factories and towns. Tanks up to 30,000 litres Septic tanks up to 10,000 litres Booster pumps and drinking water"], ["After-sales care", "services.html#care", "Service", "Something not right? Our technicians fix it, and explain how to keep it that way. Trained technicians Technical support Pool and equipment"], ["Why should I choose fibreglass?", "faq.html#choosing-0", "Answer", " The shell is durable and flexes with the ground without cracking. It is quick to install, as early as 2 to 3 weeks after you confirm your order. The finish is smooth with no sharp edges, and because algae struggle to grow on it, it needs far fewer chemicals than concrete. "], ["How do I pick the right pool?", "faq.html#choosing-1", "Answer", " Start with how you will use it: relaxing, playing, entertaining or swimming laps. Rectangular pools suit laps and a classic look. Then think about the deck, the running costs (a bigger pool costs more to keep) and safety. With young children, we strongly recommend a net or fence. "], ["Chlorine, salt or magnesium?", "faq.html#water-0", "Answer", "  Chlorine  is the most common, but you add it by hand all the time.  Salt  chlorinators turn ordinary salt into disinfectant for you.  Magnesium  chlorinators do a similar job with very few minerals. Salt and magnesium cost more to buy and less to run. "], ["What does balanced water mean?", "faq.html#water-1", "Answer", " It means four readings stay in range:   pH: 6.8 to 7.2 for fibreglass, 7.2 to 7.6 for concrete  Total alkalinity: 125 to 170 ppm  Calcium hardness: 200 to 400 ppm  Stabiliser: 40 to 100 ppm  "], ["How often should I test the water?", "faq.html#water-2", "Answer", " At least twice a week, at two ends or sides of the pool. Use test strips or a reagent kit. You will find both in our Pool Shops. "], ["When do I change the filter media?", "faq.html#care-0", "Answer", " Sand: every 2 to 3 years. Clinobrite: regenerate it each year and renew it every 3 to 4 years. "], ["I think my pool is leaking. What now?", "faq.html#care-1", "Answer", " If you add more than 5 cm of water a week, you may have a leak. Check when it happens. Only with the pump on suggests the pressure side. Only with it off suggests the suction side. All the time suggests the shell. Then call our after-sales team on  +230 233 2702 . "], ["What size water tank do you need?", "tank-size.html", "News", "Count the people at home, then add your garden."], ["Grand Baie Pool Shop", "pool-shops.html#spots", "Pool Shop", "Chemin Vingt Pieds, Grand Baie 30513 hours directions"], ["Cascavelle Pool Shop", "pool-shops.html#spots", "Pool Shop", "Cascavelle Shopping Mall, Black River Road hours directions"], ["Rivière Noire Pool Shop", "pool-shops.html#spots", "Pool Shop", "Black River Business Park, Black River 90607 hours directions"], ["Pailles Pool Shop", "pool-shops.html#spots", "Pool Shop", "Grewals Lane, Pailles hours directions"], ["Petite Rivière Pool Shop", "pool-shops.html#spots", "Pool Shop", "La Joliette, Petite Rivière 90808 hours directions"], ["Contact us", "contact.html", "Page", "phone email address write message"], ["Holiday hours", "newsfeed.html#holidays", "News", "christmas new year closed opening january december"], ["About Nabridas", "about.html", "Page", "team history story company"], ["Newsfeed", "newsfeed.html", "Page", "news blog articles advice"], ["Compare pool sizes", "pools.html#footprint", "Page", "dimensions metres fit garden"], ["Catalogue 2026 to 2027", "catalogue.html", "Page", "brochure pdf book pages read download"], ["Get a pool quote", "index.html#finder", "Page", "price devis estimate"]], "kw": {"dolphin-s100": "cleaner cleaning vacuum robot", "saphir-7": "pool swimming piscine garden", "invercaptain": "equipment pompe filtration", "led-par56": "equipment", "igarden-k40": "cleaner cleaning vacuum robot", "topaze": "pool swimming piscine garden infinity edge", "sand-filter": "equipment filtration media", "scuba-se": "cleaner cleaning vacuum robot", "vertical-tank": "storage litre citerne reservoir", "spa-3p": "pool swimming piscine garden jacuzzi hot tub", "mx6": "cleaner cleaning vacuum robot", "aquatal": "drinking filtration", "akeron": "equipment salt mineral", "jetcom": "drinking filtration pompe pressure", "square-bar": "furniture garden float", "bernache-6": "pool swimming piscine garden", "bubble-cover": "equipment", "heat-pump": "equipment heater warm"}, "url": {"dolphin-s100": "dolphin-s100.html", "saphir-7": "saphir-7.html"}};window.T={};
 document.documentElement.classList.add('js');
 const P=window.PRODUCTS,$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* Texts: window.T holds the French ones, empty in English */
+const _t=(s,n)=>((window.T||{})[s]||s).replace('{0}',n),FRA=document.documentElement.lang==='fr',_n=(n,one,many)=>_t(n===1||(FRA&&!n)?one:many,n),notes=s=>s.split(', ').map(x=>_t(x)).join(', ');
+/* Language switch: keep the search and the place on the page */
+$$('.lang a').forEach(a=>a.addEventListener('click',()=>{a.href=a.getAttribute('href').split(/[?#]/)[0]+location.search+location.hash},true));
 const KEY='nabridas-mockup-basket';let mem=[];
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||[]}catch{return mem}};
 const save=b=>{mem=b;try{localStorage.setItem(KEY,JSON.stringify(b))}catch{}count()};
 const rs=n=>'Rs '+n.toLocaleString('en-GB');
-const count=()=>{const n=load().reduce((a,i)=>a+i.q,0);$$('.count').forEach(e=>e.textContent=n);$$('.basket-link').forEach(e=>e.setAttribute('aria-label',`Basket, ${n} item${n===1?'':'s'}`))};
+const count=()=>{const n=load().reduce((a,i)=>a+i.q,0);$$('.count').forEach(e=>e.textContent=n);$$('.basket-link').forEach(e=>e.setAttribute('aria-label',_n(n,'Basket, {0} item','Basket, {0} items')))};
 let tt;const toast=(m,href,label)=>{const t=$('.toast');t.replaceChildren(Object.assign(document.createElement('span'),{textContent:m}));if(href){const a=Object.assign(document.createElement('a'),{href,textContent:label});t.append(a)}t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),5000)};
-const add=(id,q=1,note='')=>{const b=load(),l=b.find(i=>i.id===id&&(i.note||'')===note);l?l.q+=q:b.push({id,q,note});save(b);toast(P[id].type==='buy'?`${P[id].name} is in your basket`:`${P[id].name} is on your quote list`,'basket.html','View basket')};
+const add=(id,q=1,note='')=>{const b=load(),l=b.find(i=>i.id===id&&(i.note||'')===note);l?l.q+=q:b.push({id,q,note});save(b);toast(P[id].type==='buy'?_t('{0} is in your basket',P[id].name):_t('{0} is on your quote list',P[id].name),'basket.html',_t('View basket'))};
 document.addEventListener('click',e=>{
   const a=e.target.closest('[data-add]');if(a){const o=$('.pdp .qty output');add(a.dataset.add,'useqty' in a.dataset&&o?+o.textContent:1)}
-  const s=e.target.closest('[data-soon]');if(s){e.preventDefault();toast(s.dataset.soon||'This page is part of the full build, not this mockup',s.dataset.href,s.dataset.label)}
+  const s=e.target.closest('[data-soon]');if(s){e.preventDefault();toast(s.dataset.soon||_t('This page is part of the full build, not this mockup'),s.dataset.href,s.dataset.label)}
   const st=e.target.closest('.pdp [data-step]');if(st){const o=$('.pdp .qty output');o.textContent=Math.max(1,+o.textContent+ +st.dataset.step)}
 });
 const nt=$('.nav-toggle'),nav=$('#nav');
-const menu=o=>{nav.classList.toggle('open',o);nt.setAttribute('aria-expanded',o);nt.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':''};
+const menu=o=>{nav.classList.toggle('open',o);nt.setAttribute('aria-expanded',o);nt.setAttribute('aria-label',o?_t('Close menu'):_t('Open menu'));document.body.style.overflow=o?'hidden':''};
 nt.onclick=()=>menu(!nav.classList.contains('open'));nav.addEventListener('click',e=>e.target.closest('a')&&menu(false));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);nt.focus()}});
 matchMedia('(min-width:1025px)').onchange=()=>menu(false);
 $$('[role=tablist]').forEach(l=>{const t=$$('[role=tab]',l);const pick=x=>t.forEach(y=>{const on=y===x;y.setAttribute('aria-selected',on);y.tabIndex=on?0:-1;$('#'+y.getAttribute('aria-controls')).hidden=!on});
   t.forEach((x,i)=>{x.onclick=()=>pick(x);x.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const n=t[(i+d+t.length)%t.length];pick(n);n.focus()}}})});
-$$('form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();toast(f.dataset.done||'Thank you. This is a mockup, so nothing was sent.')}));
+$$('form:not([role=search])').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();toast(f.dataset.done||_t('Thank you. This is a mockup, so nothing was sent.'))}));
+/* Search: products, answers, services, shops and news */
+const plain=s=>s.normalize('NFD').replace(/[\u0300-\u036f’']/g,'').toLowerCase(),words=s=>plain(s).split(/[^a-z0-9]+/).filter(Boolean);
+/* one typo is forgiven in words of four letters or more */
+const near=(a,b)=>{if(a.length<4)return false;b=b.slice(0,a.length+1);let i=0,j=0,x=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++x>1||!i)return false;if(a[i+1]===b[j+1]){i++;j++}else if(a[i]===b[j+1])j++;else i++}return x+(a.length-i)<=1};
+const seek=term=>{let t=words(term);const S=window.SITE,m=t.filter(w=>!/^(a|d|l|de|du|des|la|le|les|un|une|et|en|au|pour|the|of|for|and|to|an)$/.test(w));if(m.length)t=m;if(!t.length||!S)return {prod:[],pages:[]};
+  const run=ok=>{const rank=(title,more)=>{const a=words(title),b=words(more);let n=0;for(const w of t){if(a.some(x=>ok(w,x)))n+=3;else if(b.some(x=>ok(w,x)))n+=1;else return 0}return n};
+    const best=l=>l.filter(x=>x[0]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+    return {prod:best(Object.keys(P).map(i=>[rank(P[i].name+' '+P[i].kind,S.kw[i]),i])),pages:best(S.pages.map(p=>[rank(p[0],p[2]+' '+p[3]),p]))}};
+  const r=run((w,x)=>x.startsWith(w)||(w.length>3&&w.endsWith('s')&&x.startsWith(w.slice(0,-1))));return r.prod.length||r.pages.length?r:run(near)};
+const sd=$('#search');if(sd){const inp=$('#sq'),out=$('#sres'),el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x)n.textContent=x;return n};
+  const hit=(href,name,sub,img)=>{const a=el('a','hit'),t=el('span');a.href=href;if(img){const m=el('img');m.src=img;m.alt='';a.append(m)}t.append(el('b','',name),el('span','',sub));a.append(t);return a};
+  const list=(cap,items)=>{const u=el('ul');items.forEach(a=>{const l=el('li');l.append(a);u.append(l)});return [el('p','cap',cap),u]};
+  const show=()=>{const v=inp.value.trim();out.scrollTop=0;
+    if(!words(v).length){const d=el('div','try');['Pool robot','Heat pump','Water tank','Leak','Grand Baie'].map(w=>_t(w)).forEach(w=>{const b=el('button','chip',w);b.type='button';b.onclick=()=>{inp.value=w;show();inp.focus()};d.append(b)});out.replaceChildren(el('p','cap',_t('Try one of these')),d);$('#sstat').textContent='';return}
+    const {prod,pages}=seek(v),n=prod.length+pages.length;$('#sstat').textContent=n?_n(n,'{0} result','{0} results'):_t('No results');
+    if(!n){const d=el('div','lost'),t=el('div'),m=el('img');m.src='assets/art/dodo.svg';m.alt='';const a=el('a','link',_t('Ask us instead'));a.href='contact.html';t.append(el('h2','',_t('Nothing in the water')),a);d.append(m,t);out.replaceChildren(d);return}
+    const p=prod.slice(0,4).map(i=>{const q=P[i],u=SITE.url[i],a=hit(u||'shop.html?q='+encodeURIComponent(q.name),q.name,q.kind,q.img);if(q.cat==='pools')a.classList.add('photo');a.append(el('span','amt',q.price?rs(q.price):_t('On quote')));return a});
+    const g=pages.slice(0,prod.length?3:6).map(x=>hit(x[1],x[0],x[2]));
+    out.replaceChildren(...(p.length?list(_t('Products'),p):[]),...(g.length?list(p.length?_t('Also useful'):_t('Pages and answers'),g):[]));
+    if(prod.length>4){const a=el('a','btn all',_t('See all {0} products',prod.length));a.href='shop.html?q='+encodeURIComponent(v);out.append(a)}};
+  const open=()=>{if(sd.open)return;sd.showModal();show();inp.select()};
+  $$('.find').forEach(b=>b.onclick=open);$('.shut',sd).onclick=()=>sd.close();inp.oninput=show;
+  sd.onclick=e=>{if(e.target===sd||e.target.closest('a'))sd.close()};
+  $('form',sd).onsubmit=e=>{e.preventDefault();const {prod,pages}=seek(inp.value);if(prod.length>1){const a=el('a');a.href='shop.html?q='+encodeURIComponent(inp.value.trim());sd.append(a);a.click();a.remove()}else if(prod.length||pages.length)$('.hit',out).click()};
+  sd.onkeydown=e=>{if(e.key==='Escape'){e.preventDefault();sd.close();return}const d={ArrowDown:1,ArrowUp:-1}[e.key];if(!d)return;const l=[inp,...$$('.hit,.all,.link',out)],n=l[l.indexOf(document.activeElement)+d];if(n){e.preventDefault();n.focus()}};
+  document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();open()}})}
+/* A link to one answer opens it */
+{const go=()=>{const d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView({block:'center'})}};addEventListener('hashchange',go);go()}
 /* Shop filters: JetSmartFilters in production */
 const grid=$('#grid');if(grid){const cards=$$('.product',grid),form=$('#facets'),side=$('#side'),tog=$('.side-toggle'),boxes=$$('input',form),groups=['cat','type','price'];
   const val={cat:p=>p.cat,type:p=>p.type,price:p=>!p.price?'':p.price<15000?'low':p.price<=40000?'mid':'high'};
+  let term=(new URLSearchParams(location.search).get('q')||'').trim(),hits=term?new Set(seek(term).prod.map(i=>P[i])):null;const unterm=()=>{term='';hits=null};
   const picked=g=>boxes.filter(b=>b.name===g&&b.checked).map(b=>b.value);
-  const fits=(p,skip)=>groups.every(g=>{const v=picked(g);return g===skip||!v.length||v.includes(val[g](p))});
+  const fits=(p,skip)=>(!hits||hits.has(p))&&groups.every(g=>{const v=picked(g);return g===skip||!v.length||v.includes(val[g](p))});
   const draw=()=>{const on=boxes.filter(b=>b.checked);let n=0;
     cards.forEach(k=>{const y=fits(P[k.dataset.id]);k.style.display=y?'':'none';n+=y});
-    $$('.promo',grid).forEach(p=>p.style.display=on.length?'none':'');
+    $$('.promo',grid).forEach(p=>p.style.display=on.length||hits?'none':'');
     boxes.forEach(b=>b.closest('label').querySelector('.n').textContent=cards.filter(k=>{const p=P[k.dataset.id];return fits(p,b.name)&&val[b.name](p)===b.value}).length);
-    const t=`${n} product${n===1?'':'s'}`;$('#found').textContent=t;$('#none').hidden=!!n;$('.side-done').textContent=n?`Show ${t}`:'No matches yet';$('#fcount').textContent=on.length?` (${on.length})`:'';
+    const t=_n(n,'{0} product','{0} products');$('#found').textContent=t;$('#none').hidden=!!n;$('.side-done').textContent=n?_t('Show {0}',t):_t('No matches yet');$('#fcount').textContent=on.length?` (${on.length})`:'';
     const pill=(text,cls,fn)=>{const x=document.createElement('button');x.type='button';x.className='chip'+cls;x.textContent=text;x.onclick=()=>{fn();draw();$('#found').focus({preventScroll:true})};return x};
-    $('#active').replaceChildren(...on.map(b=>{const x=pill(b.dataset.label,'',()=>b.checked=false);x.setAttribute('aria-label','Remove filter: '+b.dataset.label);x.append(document.createElement('i'));return x}),...(on.length?[pill('Clear all',' clear',()=>form.reset())]:[]))};
-  form.onchange=draw;form.onsubmit=e=>e.preventDefault();$('[data-clear]').onclick=()=>{form.reset();draw();$('#found').focus({preventScroll:true})};
+    $('#active').replaceChildren(...(hits?[(x=>{x.setAttribute('aria-label',_t('Remove search: {0}',term));x.append(document.createElement('i'));return x})(pill(`“${term}”`,'',unterm))]:[]),...on.map(b=>{const x=pill(b.dataset.label,'',()=>b.checked=false);x.setAttribute('aria-label',_t('Remove filter: {0}',b.dataset.label));x.append(document.createElement('i'));return x}),...(on.length+!!hits>1||on.length?[pill(_t('Clear all'),' clear',()=>{unterm();form.reset()})]:[]))};
+  form.onchange=draw;form.onsubmit=e=>e.preventDefault();$('[data-clear]').onclick=()=>{unterm();form.reset();draw();$('#found').focus({preventScroll:true})};
   const open=v=>{side.classList.toggle('open',v);tog.setAttribute('aria-expanded',v)};tog.onclick=()=>open(!side.classList.contains('open'));
   $('.side-done').onclick=()=>{open(false);tog.focus({preventScroll:true});$('.filters').scrollIntoView({block:'center'})};
   const q=new URLSearchParams(location.search).get('cat');boxes.forEach(b=>b.checked=b.name==='cat'&&b.value===q);draw();
   const all=[...grid.children];
   $('#sort').onchange=e=>{const v=e.target.value,pr=k=>P[k.dataset.id].price||Infinity;const o=v==='pop'?all:[...cards].sort((a,b)=>v==='name'?P[a.dataset.id].name.localeCompare(P[b.dataset.id].name):pr(a)-pr(b)).concat($$('.promo',grid));o.forEach(k=>grid.append(k))}}
 /* Pool options */
-const cfg=$('#config');if(cfg){const upd=()=>{const c=$('input[name=colour]:checked',cfg);$('#s-colour').textContent=c.value;$('#live').style.setProperty('--pool',c.dataset.hex);const o=$$('input[type=checkbox]:checked',cfg).map(i=>i.value);$('#s-opts').textContent=o.join(', ')||'None yet';return [$('#s-colour').textContent,...o].join(', ')};cfg.onchange=upd;upd();$('#addpool').onclick=()=>add('saphir-7',1,upd())}
+const cfg=$('#config');if(cfg){const upd=()=>{const c=$('input[name=colour]:checked',cfg);$('#s-colour').textContent=_t(c.value);$('#live').style.setProperty('--pool',c.dataset.hex);const o=$$('input[type=checkbox]:checked',cfg).map(i=>i.value);$('#s-opts').textContent=o.map(x=>_t(x)).join(', ')||_t('None yet');return [c.value,...o].join(', ')};cfg.onchange=upd;upd();$('#addpool').onclick=()=>add('saphir-7',1,upd())}
 /* Basket */
 const bk=$('#basket');if(bk){
   if(new URLSearchParams(location.search).has('sample'))save([{id:'dolphin-s100',q:1},{id:'led-par56',q:2},{id:'saphir-7',q:1,note:'Pool Blue, Heat pump, Safety net'}]);
   const draw=()=>{const b=load().filter(i=>P[i.id]);const row=(i)=>{const p=P[i.id],k=b.indexOf(i),d=document.createElement('div');d.className='line';
-    d.innerHTML=`<img src="${p.img}" alt="" width="86" height="86"><div class="t"><h3></h3><p class="small note"></p><div class="row"><span class="qty"><button aria-label="One fewer" data-k="-1">&minus;</button><output>${i.q}</output><button aria-label="One more" data-k="1">+</button></span><button class="rm">Remove</button></div></div>${p.price?`<span class="amt">${rs(p.price*i.q)}</span>`:''}`;
-    $('h3',d).textContent=p.name;$('.note',d).textContent=i.note||p.kind;
+    d.innerHTML=`<img src="${p.img}" alt="" width="86" height="86"><div class="t"><h3></h3><p class="small note"></p><div class="row"><span class="qty"><button aria-label="${_t('One fewer')}" data-k="-1">&minus;</button><output>${i.q}</output><button aria-label="${_t('One more')}" data-k="1">+</button></span><button class="rm">${_t('Remove')}</button></div></div>${p.price?`<span class="amt">${rs(p.price*i.q)}</span>`:''}`;
+    $('h3',d).textContent=p.name;$('.note',d).textContent=i.note?notes(i.note):p.kind;
     $$('[data-k]',d).forEach(x=>x.onclick=()=>{i.q=Math.max(1,i.q+ +x.dataset.k);save(b);draw()});$('.rm',d).onclick=()=>{b.splice(k,1);save(b);draw()};return d};
     const buy=b.filter(i=>P[i.id].type==='buy'),qt=b.filter(i=>P[i.id].type==='quote');
     $('#buy-lines').replaceChildren(...buy.map(row));$('#quote-lines').replaceChildren(...qt.map(row));
@@ -668,14 +763,43 @@ $$('[name=fp]').forEach(r=>r.onchange=()=>{const w=$('#fpw'),{w:a,h:b}=r.dataset
 $$('[data-pick]').forEach(a=>a.addEventListener('click',()=>$('#q-s').value=a.dataset.pick));
 /* Pool Shops: open or closed, Mauritius time */
 {const t=new Date(new Date().toLocaleString('en-US',{timeZone:'Indian/Mauritius'})),day=t.getDay(),h=t.getHours()+t.getMinutes()/60;
-$$('.spot[data-wd]').forEach(s=>{const r=(day===0?'':day===6?s.dataset.sat:s.dataset.wd).split(',').map(Number),on=r.length===2&&h>=r[0]&&h<r[1],n=$('.now',s);n.hidden=false;n.classList.toggle('open',on);n.textContent=on?'Open now':'Closed now'})}
+const ymd=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();
+$$('.spot[data-wd]').forEach(s=>{const r=(day===0?'':day===6?s.dataset.sat:s.dataset.wd).split(',').map(Number);/* holiday calendar: from-to-closing time, 0 means closed all day */s.dataset.hol.split(' ').forEach(x=>{const [a,b,c]=x.split('-').map(Number);if(ymd>=a&&ymd<=b)r[1]=Math.min(r[1]??0,c)});const on=r.length===2&&h>=r[0]&&h<r[1],n=$('.now',s);n.hidden=false;n.classList.toggle('open',on);n.textContent=on?_t('Open now'):_t('Closed now')})}
 /* FAQ: highlight the topic being read */
 const tops=$$('.topics a');if(tops.length){tops[0].setAttribute('aria-current','true');const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)tops.forEach(a=>a.hash==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-25% 0px -60%'});$$('.fgroup').forEach(g=>o.observe(g))}
+/* Catalogue: two pages side by side on desktop, one on phones. Real3D Flipbook in production */
+const bo=$('#book');if(bo){const N=16,pg=$('.pages',bo),L=$('.l img',bo),Rr=$('.r img',bo),fl=$('.leaf-turn',bo),fr=$('.front',fl),ba=$('.back',fl),zo=$('#zoomer'),zi=$('#z-img'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,th=$$('.thumbs a');
+  const src=(n,s='')=>'assets/catalogue/p'+String(n).padStart(2,'0')+s+'.webp',two=()=>innerWidth>=1025,name=n=>_t('Page {0}',n)+', '+$('span',th[n-1]).textContent;
+  const pair=p=>!two()?[0,p]:p===1?[0,1]:p%2?[p-1,p]:[p,p<N?p+1:0];
+  const put=(im,n)=>{im.parentElement.classList.toggle('blank',!n);if(n){im.src=src(n);im.alt=name(n)}else im.alt=''};
+  let cur=1,busy=0,zp=1;
+  const mark=()=>{const s=pair(cur),v=s.filter(Boolean),t=v.join(' - ')+' / '+N;$('#bk-n').textContent=t;$('#bk-prev').disabled=v[0]===1;$('#bk-next').disabled=v.at(-1)===N;pg.classList.toggle('first',two()&&!s[0]);pg.classList.toggle('last',two()&&!s[1]);th.forEach((a,i)=>v.includes(i+1)?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+  const draw=()=>{const s=pair(cur);put(L,s[0]);put(Rr,s[1]);mark()};
+  const go=async p=>{p=Math.max(1,Math.min(N,p));if(busy)return;const a=pair(cur),z=pair(p);if(a[0]===z[0]&&a[1]===z[1])return;const fwd=p>cur;cur=p;try{history.replaceState(null,'','#p'+p)}catch{}
+    if(still)return draw();busy=1;
+    await Promise.race([Promise.all(z.filter(Boolean).map(n=>{const i=new Image;i.src=src(n);return i.decode().catch(()=>{})})),new Promise(r=>setTimeout(r,1500))]);
+    const d=two(),face=(im,n)=>{im.style.visibility=n?'':'hidden';if(n)im.src=src(n)};
+    fl.className='leaf-turn '+(d?fwd?'right':'left':'one');
+    if(d){face(fr,fwd?a[1]:a[0]);face(ba,fwd?z[0]:z[1])}else{face(fr,fwd?a[1]:z[1]);face(ba,0)}
+    await Promise.all([fr,ba].map(i=>i.decode().catch(()=>{})));fl.hidden=false;
+    if(d){fwd?put(Rr,z[1]):put(L,z[0])}else if(fwd)put(Rr,z[1]);
+    mark();const from=d?0:fwd?0:-110,to=d?(fwd?-180:180):fwd?-110:0;
+    try{await fl.animate([{transform:`rotateY(${from}deg)`},{transform:`rotateY(${to}deg)`}],{duration:d?820:520,easing:'cubic-bezier(.45,.05,.25,1)',fill:'forwards'}).finished}catch{}
+    draw();await Promise.all([L,Rr].map(i=>i.decode().catch(()=>{})));fl.hidden=true;fl.getAnimations().forEach(x=>x.cancel());busy=0};
+  const step=k=>{const s=pair(cur).filter(Boolean);go(k>0?s.at(-1)+1:s[0]-1)};
+  $('#bk-prev').onclick=()=>step(-1);$('#bk-next').onclick=()=>step(1);
+  bo.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();step(k)}};
+  const zoom=n=>{zp=Math.max(1,Math.min(N,n));zi.src=src(zp,'-l');zi.alt=name(zp);$('#z-n').textContent=zp+' / '+N;$('#z-prev').disabled=zp===1;$('#z-next').disabled=zp===N;$('.zoom-in').scrollTo(0,0);if(!zo.open){zo.showModal();$('.zoom-in').focus()}};
+  $('#bk-zoom').onclick=()=>zoom(pair(cur).filter(Boolean)[0]);$('#z-prev').onclick=()=>zoom(zp-1);$('#z-next').onclick=()=>zoom(zp+1);$('#z-shut').onclick=()=>zo.close();zo.onclose=()=>go(zp);
+  let x0=null,moved=0;bo.onpointerdown=e=>{x0=e.clientX;moved=0};bo.onpointerup=e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>40){moved=1;step(d<0?1:-1)}};bo.ondragstart=e=>e.preventDefault();
+  bo.onclick=e=>{if(moved)return;const f=e.target.closest('.leaf');if(!f)return;if(two())step(f.classList.contains('r')?1:-1);else zoom(cur)};
+  th.forEach((a,i)=>a.addEventListener('click',e=>{e.preventDefault();go(i+1);bo.scrollIntoView({block:'center'});bo.focus({preventScroll:true})}));
+  const h=()=>{const m=location.hash.match(/^#p(\d+)$/);return m?Math.max(1,Math.min(N,+m[1])):0};cur=h()||1;addEventListener('hashchange',()=>h()&&go(h()));let was=two();addEventListener('resize',()=>{if(two()!==was){was=two();draw()}});draw()}
 /* Checkout */
 const cf=$('#coform');if(cf){if(new URLSearchParams(location.search).has('sample'))save([{id:'dolphin-s100',q:1},{id:'led-par56',q:2}]);
   const all=load().filter(i=>P[i.id]),buy=all.filter(i=>P[i.id].type==='buy'),rest=all.filter(i=>P[i.id].type!=='buy');
   $('#co').hidden=!buy.length;$('#co-empty').hidden=!!buy.length;$('#co-quote').hidden=!rest.length;
-  $('#co-lines').replaceChildren(...buy.map(i=>{const d=document.createElement('div');d.className='line';d.innerHTML=`<img src="${P[i.id].img}" alt="" width="86" height="86"><div class="t"><h3></h3><p class="small">Quantity: ${+i.q}</p></div><span class="amt">${rs(P[i.id].price*i.q)}</span>`;$('h3',d).textContent=P[i.id].name;return d}));
+  $('#co-lines').replaceChildren(...buy.map(i=>{const d=document.createElement('div');d.className='line';d.innerHTML=`<img src="${P[i.id].img}" alt="" width="86" height="86"><div class="t"><h3></h3><p class="small">${_t('Quantity: {0}',+i.q)}</p></div><span class="amt">${rs(P[i.id].price*i.q)}</span>`;$('h3',d).textContent=P[i.id].name;return d}));
   $('#co-total').textContent=rs(buy.reduce((a,i)=>a+P[i.id].price*i.q,0));
   cf.addEventListener('submit',e=>{e.stopImmediatePropagation();e.preventDefault();$('#co-shop').textContent=$('[name=shop]:checked').value;save(rest);$('#co').hidden=true;$('#co-done').hidden=false;$('#co-done').focus({preventScroll:true});scrollTo({top:0})},true)}
 
@@ -683,7 +807,7 @@ const cf=$('#coform');if(cf){if(new URLSearchParams(location.search).has('sample
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,root=document.documentElement;
 if(!calm){
   /* Entrance: tag blocks, stagger neighbours */
-  const T='main h2:not(.sr),.cat,.step,.products:not(.shopgrid)>.product,.facts,.bigspec,.kit,.quote,.team,.map,.shops details,.why li,.svc .art,.svc .t>:not(h2),.tl li,.people li,.crew,.band,.spot,.door,.fgroup details,.specs tr,.foot-row .plot,.foot-row .lead,.fp,.sheet,.finder .tabs,.finder .show,.news,.foot>div';
+  const T='main h2:not(.sr),.cat,.step,.products:not(.shopgrid)>.product,.facts,.bigspec,.kit,.quote,.team,.map,.shops details,.why li,.svc .art,.svc .t>:not(h2),.tl li,.people li,.crew,.band,.spot,.door,.post,.hol,.sizes li,.thumbs li,.dims,.tip,.story-body figure,.fgroup details,.specs tr,.foot-row .plot,.foot-row .lead,.fp,.sheet,.finder .tabs,.finder .show,.news,.foot>div';
   $$(T).filter(e=>!e.closest('.shopgrid,.floaty,.basket-top,.range,.summary,.panel,.config')&&!e.matches('.peach-half+.container .facts')&&!e.parentElement.closest('.reveal')).forEach(e=>e.classList.add('reveal'));
   $$('.reveal').forEach(e=>{const s=[...e.parentElement.children].filter(x=>x.classList.contains('reveal'));e.style.setProperty('--d',Math.min(s.indexOf(e),5)*.08+'s')});
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;io.unobserve(t);t.classList.add('in');setTimeout(()=>{t.classList.remove('reveal','in');t.style.removeProperty('--d')},1600)}),{threshold:.05,rootMargin:'0px 0px -6%'});
