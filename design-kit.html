@@ -620,6 +620,8 @@ details::details-content{height:0;overflow:clip;transition:height .5s var(--ease
   .line{position:relative}.line .amt{position:absolute;right:0;top:1.2rem}.line:has(.amt) h3{padding-right:6.2rem}.line:has(.amt) .t{padding-right:0}
   .post p{text-wrap:pretty}
 }
+/* Side-by-side buttons share the width of the longest one */
+@media(min-width:768px){.btns:has(>.btn:first-child+.btn:last-child){display:grid;grid-auto-flow:column;grid-auto-columns:1fr;width:max-content;max-width:100%}.hero .btns:has(>.btn+.btn),.empty .btns:has(>.btn+.btn){margin-inline:auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none}}
 
 .k{padding:64px 0;border-bottom:2px solid #E4EAF2}.k>.container>h2{font-size:clamp(2.2rem,4vw,3.6rem);margin-bottom:28px}
